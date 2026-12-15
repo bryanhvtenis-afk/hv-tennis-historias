@@ -10,12 +10,16 @@ Campos del JSON:
   datos     lista de [etiqueta, valor], máx. 4 (fechas, sede, categoría...)
   fuente    nombre corto de la fuente, p. ej. "ATP Tour"
   fondo     (opcional) nombre de una foto de assets/fondos; si falta se elige una
+  imagen    (opcional) {"archivo": "historias/_candidatas/2.jpg", "credito": "Autor · CC BY 2.0"}
+            foto libre de buscar_imagen.py; reemplaza la foto de la academia
+  banderas  (opcional) 1 o 2 códigos de país ISO de 2 letras, p. ej. ["ec", "au"]
 """
 import hashlib
 import json
 import shutil
 import subprocess
 import sys
+import urllib.request
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -110,6 +114,8 @@ Y_TEXTO = 590
 
 
 def elegir_fondo(d):
+    if d.get("imagen"):
+        return BASE / d["imagen"]["archivo"]
     fondos = sorted((BASE / "assets" / "fondos").glob("*.jpg"))
     if d.get("fondo"):
         return BASE / "assets" / "fondos" / d["fondo"]
@@ -150,9 +156,12 @@ def capa_texto(d):
     dr.rectangle([0, 0, 14, H], fill=VERDE)
     logo = Image.open(BASE / "assets" / "logo.jpg").convert("RGB").resize((150, 150), Image.LANCZOS)
     capa.paste(logo, (M - 12, 220))
-    # aviso de que la foto es de la academia, no de la noticia
+    poner_banderas(capa, d.get("banderas") or [])
+    # crédito de la foto (o aviso de que es de la academia)
     f_tag = fuente("Archivo.ttf", 26, 600)
-    tag = "Foto: entrenamiento HV Tennis"
+    tag = "Foto: " + d["imagen"]["credito"] if d.get("imagen") else "Foto: entrenamiento HV Tennis"
+    while dr.textlength(tag, font=f_tag) > W - 2 * M - 200 and len(tag) > 20:
+        tag = tag[:-2]
     tw = dr.textlength(tag, font=f_tag)
     dr.rounded_rectangle([W - M - tw - 32, 236, W - M, 284], radius=24, fill=(10, 12, 9, 170))
     dr.text((W - M - tw - 16, 245), tag, font=f_tag, fill=(220, 228, 218, 255))
@@ -173,6 +182,48 @@ def capa_texto(d):
     if d.get("fuente"):
         dr.text((M, H - 212), "Fuente: " + d["fuente"], font=f_src, fill=GRIS)
     return capa, esc
+
+
+def bandera(codigo):
+    """Bandera en PNG desde flagcdn.com (dominio público), guardada en caché."""
+    codigo = codigo.lower()
+    cache = BASE / "assets" / "banderas" / f"{codigo}.png"
+    if not cache.exists():
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        req = urllib.request.Request(f"https://flagcdn.com/w640/{codigo}.png",
+                                     headers={"User-Agent": "hv-tennis-historias/1.0"})
+        cache.write_bytes(urllib.request.urlopen(req, timeout=30).read())
+    return Image.open(cache).convert("RGBA")
+
+
+def poner_banderas(capa, codigos):
+    codigos = codigos[:2]
+    if not codigos:
+        return
+    alto = 160
+    imgs = []
+    for c in codigos:
+        b = bandera(c)
+        b = b.resize((int(b.width * alto / b.height), alto), Image.LANCZOS)
+        marco = Image.new("RGBA", (b.width + 12, b.height + 12), (255, 255, 255, 255))
+        marco.paste(b, (6, 6), b)
+        imgs.append(marco)
+    dr = ImageDraw.Draw(capa)
+    f_vs = fuente("Anton-Regular.ttf", 96)
+    sep = 150 if len(imgs) == 2 else 0
+    total = sum(i.width for i in imgs) + sep
+    x = (W - total) // 2
+    y = 400
+    for k, im in enumerate(imgs):
+        sombra = Image.new("RGBA", im.size, (0, 0, 0, 140))
+        capa.alpha_composite(sombra, (x + 8, y + 10))
+        capa.alpha_composite(im, (x, y))
+        x += im.width
+        if k == 0 and len(imgs) == 2:
+            vw = dr.textlength("VS", font=f_vs)
+            dr.text((x + (sep - vw) / 2, y + alto / 2 - 58), "VS", font=f_vs, fill=(255, 255, 255, 255),
+                    stroke_width=4, stroke_fill=(10, 12, 9, 255))
+            x += sep
 
 
 def ffmpeg_bin():

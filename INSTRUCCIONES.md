@@ -15,12 +15,17 @@ Aficionados al tenis en Ecuador y chicos de competición (juveniles) con sus pad
 - Usa WebSearch y publica solo datos confirmados en una fuente oficial (atptour.com, wtatennis.com, itftennis.com, sitio del torneo, FET) o en dos medios serios.
 - Nunca inventes resultados, fechas ni rankings. Si no puedes confirmar un dato, elige otro tema.
 - Prefiere noticias de los últimos 7 días o eventos de los próximos 60 días.
-- No uses fotos de otras personas ni de medios. Solo el diseño de texto de render.py.
+- No uses fotos de medios, agencias ni redes sociales. Solo banderas, fotos libres de buscar_imagen.py (licencias CC0, dominio público o CC BY, siempre con su crédito) o las fotos de la academia.
 
 ## Pasos
 1. Lee `publicados.json` y no repitas un tema publicado en los últimos 14 días.
 2. Investiga y elige el tema.
 3. Crea `historias/AAAA-MM-DD-HHMM.json` con: etiqueta (máx. 20 caracteres), titulo (máx. 45), cuerpo (UNA frase corta, español de Ecuador, tono cercano de entrenador), datos (hasta 3 pares [etiqueta, valor]) y fuente (nombre corto). No pongas el campo fondo: el script elige una foto de la academia.
+3b. Imagen de la historia (elige UNA opción):
+   - Si el tema enfrenta a países o habla de un país (Copa Davis, Billie Jean King Cup, un tenista ecuatoriano en el exterior), agrega `"banderas": ["ec", "au"]` con los códigos ISO de 2 letras.
+   - Si no, busca una foto libre: `python buscar_imagen.py "<búsqueda en inglés: sede, estadio, trofeo, cancha o ciudad>" 6`. Mira cada candidata con la herramienta Read y elige una que tenga relación clara con el tema. Rechaza fotos donde la persona principal sea reconocible (no queremos que parezca que un tenista respalda la academia), con marcas de agua, borrosas o sin relación. Agrega `"imagen": {"archivo": "<archivo>", "credito": "<credito>"}` copiando exactamente el crédito que imprime el script.
+   - Si nada sirve, no pongas ninguno de los dos campos: el script usa una foto de la academia.
+   Puedes combinar banderas con imagen libre.
 4. Ejecuta `pip install pillow imageio-ffmpeg -q` si hace falta y luego `python render.py historias/<archivo>.json`. Crea un .jpg y un .mp4 de 10 segundos con música. Si da error de texto largo, acorta y repite.
 5. Haz commit del .json, el .jpg y el .mp4 y haz push a la rama main. Si el push a main es rechazado, haz push a la rama `claude/historias` y usa esa rama en el enlace del paso 6.
 6. Espera 30 segundos y comprueba con curl que `https://raw.githubusercontent.com/bryanhvtenis-afk/hv-tennis-historias/<rama>/historias/<archivo>.mp4` responde 200.
