@@ -1,7 +1,7 @@
 """Genera una historia de Instagram (1080x1920 JPEG) con la marca HV Tennis.
 
 Uso: python render.py historias/2026-12-15-a.json
-Crea la imagen .jpg junto al .json.
+Crea junto al .json: la imagen .jpg y el video .mp4 (10 s, con música).
 
 Campos del JSON:
   etiqueta  texto corto arriba, p. ej. "GRAND SLAM" o "TORNEOS ECUADOR"
@@ -9,8 +9,12 @@ Campos del JSON:
   cuerpo    1 a 3 frases cortas
   datos     lista de [etiqueta, valor], máx. 4 (fechas, sede, categoría...)
   fuente    nombre corto de la fuente, p. ej. "ATP Tour"
+  fondo     (opcional) nombre de una foto de assets/fondos; si falta se elige una
 """
+import hashlib
 import json
+import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -50,11 +54,11 @@ def partir(draw, texto, f, ancho):
     return lineas
 
 
-def maquetar(d, dr, esc, dibujar=None):
+def maquetar(d, dr, esc, dibujar=None, y0=400):
     """Calcula (y dibuja si dibujar=True) el contenido. Devuelve la y final."""
     M = 90
     ancho = W - 2 * M
-    y = 400
+    y = y0
     f_et = fuente("Archivo.ttf", 38, 700)
     et = d.get("etiqueta", "").upper()
     if dibujar:
@@ -84,7 +88,7 @@ def maquetar(d, dr, esc, dibujar=None):
         y += int(tc * 0.5)
     y += 20
 
-    datos = d.get("datos", [])[:4]
+    datos = d.get("datos", [])[:3]
     if datos:
         f_dl = fuente("Archivo.ttf", int(30 * esc), 700)
         f_dv = fuente("Archivo.ttf", int(42 * esc), 700)
@@ -101,23 +105,65 @@ def maquetar(d, dr, esc, dibujar=None):
     return y
 
 
-def render(ruta_json):
-    d = json.loads(Path(ruta_json).read_text(encoding="utf-8"))
-    im = Image.new("RGB", (W, H), BG)
-    dr = ImageDraw.Draw(im)
+FOTO_H = 640  # alto de la franja de foto arriba
+Y_TEXTO = 590
+
+
+def elegir_fondo(d):
+    fondos = sorted((BASE / "assets" / "fondos").glob("*.jpg"))
+    if d.get("fondo"):
+        return BASE / "assets" / "fondos" / d["fondo"]
+    h = int(hashlib.md5(d["titulo"].encode("utf-8")).hexdigest(), 16)
+    return fondos[h % len(fondos)]
+
+
+def capa_fondo(foto):
+    """Lienzo oscuro con la foto arriba, fundida hacia abajo."""
+    base = Image.new("RGB", (W, H), BG)
+    im = Image.open(foto).convert("RGB")
+    esc = max(W / im.width, FOTO_H / im.height)
+    im = im.resize((int(im.width * esc) + 1, int(im.height * esc) + 1), Image.LANCZOS)
+    x = (im.width - W) // 2
+    im = im.crop((x, 0, x + W, FOTO_H))
+    base.paste(im, (0, 0))
+    return base
+
+
+def capa_texto(d):
+    """Capa transparente con degradado, logo, textos y pie."""
+    capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    grad = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(grad)
+    for y in range(H):
+        if y < 120:
+            a = 110 - y * 0.6
+        elif y < 330:
+            a = 40
+        elif y < FOTO_H:
+            a = 40 + (y - 330) / (FOTO_H - 330) * 215
+        else:
+            a = 255
+        gd.line([(0, y), (W, y)], fill=BG + (int(max(0, min(255, a))),))
+    capa = Image.alpha_composite(capa, grad)
+    dr = ImageDraw.Draw(capa)
     M = 90
     dr.rectangle([0, 0, 14, H], fill=VERDE)
-
     logo = Image.open(BASE / "assets" / "logo.jpg").convert("RGB").resize((150, 150), Image.LANCZOS)
-    im.paste(logo, (M - 12, 220))
+    capa.paste(logo, (M - 12, 220))
+    # aviso de que la foto es de la academia, no de la noticia
+    f_tag = fuente("Archivo.ttf", 26, 600)
+    tag = "Foto: entrenamiento HV Tennis"
+    tw = dr.textlength(tag, font=f_tag)
+    dr.rounded_rectangle([W - M - tw - 32, 236, W - M, 284], radius=24, fill=(10, 12, 9, 170))
+    dr.text((W - M - tw - 16, 245), tag, font=f_tag, fill=(220, 228, 218, 255))
 
     limite = H - 370
     esc = 1.0
-    while esc > 0.55 and maquetar(d, dr, esc) > limite:
+    while esc > 0.5 and maquetar(d, dr, esc, y0=Y_TEXTO) > limite:
         esc -= 0.05
-    if maquetar(d, dr, esc) > limite:
+    if maquetar(d, dr, esc, y0=Y_TEXTO) > limite:
         sys.exit("ERROR: demasiado texto, acorta el titulo, el cuerpo o los datos")
-    maquetar(d, dr, esc, dibujar=True)
+    maquetar(d, dr, esc, dibujar=True, y0=Y_TEXTO)
 
     f_pie = fuente("Archivo.ttf", 34, 700)
     f_src = fuente("Archivo.ttf", 28, 500)
@@ -126,10 +172,60 @@ def render(ruta_json):
     dr.text((M, H - 255), "Clases y análisis biomecánico · 099 285 7410", font=f_src, fill=GRIS)
     if d.get("fuente"):
         dr.text((M, H - 212), "Fuente: " + d["fuente"], font=f_src, fill=GRIS)
+    return capa, esc
 
-    salida = Path(ruta_json).with_suffix(".jpg")
-    im.save(salida, "JPEG", quality=90)
-    print(salida, "escala", round(esc, 2))
+
+def ffmpeg_bin():
+    exe = shutil.which("ffmpeg")
+    if exe:
+        return exe
+    try:
+        import imageio_ffmpeg
+    except ImportError:
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "imageio-ffmpeg"], check=True)
+        import imageio_ffmpeg
+    return imageio_ffmpeg.get_ffmpeg_exe()
+
+
+def hacer_video(fondo_jpg, capa_png, salida, segundos=10):
+    fps = 30
+    n = segundos * fps
+    filtro = (
+        f"[0:v]scale=2160:3840,zoompan=z='1+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='0':d={n}:s={W}x{H}:fps={fps}[bg];"
+        f"[bg][1:v]overlay=0:0,format=yuv420p[v];"
+        f"[2:a]atrim=0:{segundos},afade=t=in:d=0.5,afade=t=out:st={segundos - 1.2}:d=1.2,volume=0.8[a]"
+    )
+    cmd = [ffmpeg_bin(), "-y", "-loglevel", "error",
+           "-loop", "1", "-i", str(fondo_jpg),
+           "-i", str(capa_png),
+           "-i", str(BASE / "assets" / "musica.mp3"),
+           "-filter_complex", filtro, "-map", "[v]", "-map", "[a]",
+           "-t", str(segundos), "-r", str(fps),
+           "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-pix_fmt", "yuv420p",
+           "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(salida)]
+    subprocess.run(cmd, check=True)
+
+
+def render(ruta_json):
+    ruta = Path(ruta_json)
+    d = json.loads(ruta.read_text(encoding="utf-8"))
+    foto = elegir_fondo(d)
+    fondo = capa_fondo(foto)
+    capa, esc = capa_texto(d)
+
+    final = Image.alpha_composite(fondo.convert("RGBA"), capa).convert("RGB")
+    final.save(ruta.with_suffix(".jpg"), "JPEG", quality=90)
+
+    tmp_fondo = ruta.with_name(ruta.stem + "_fondo.tmp.jpg")
+    tmp_capa = ruta.with_name(ruta.stem + "_capa.tmp.png")
+    fondo.save(tmp_fondo, quality=92)
+    capa.save(tmp_capa)
+    try:
+        hacer_video(tmp_fondo, tmp_capa, ruta.with_suffix(".mp4"))
+    finally:
+        tmp_fondo.unlink(missing_ok=True)
+        tmp_capa.unlink(missing_ok=True)
+    print(ruta.with_suffix(".jpg"), ruta.with_suffix(".mp4"), "escala", round(esc, 2), "fondo", foto.name)
 
 
 if __name__ == "__main__":

@@ -20,10 +20,10 @@ Aficionados al tenis en Ecuador y chicos de competición (juveniles) con sus pad
 ## Pasos
 1. Lee `publicados.json` y no repitas un tema publicado en los últimos 14 días.
 2. Investiga y elige el tema.
-3. Crea `historias/AAAA-MM-DD-HHMM.json` con: etiqueta (máx. 20 caracteres), titulo (máx. 45), cuerpo (1 a 2 frases cortas, español de Ecuador, tono cercano de entrenador), datos (hasta 4 pares [etiqueta, valor]) y fuente (nombre corto).
-4. Ejecuta `pip install pillow -q` si hace falta y luego `python render.py historias/<archivo>.json`. Si da error de texto largo, acorta y repite.
-5. Haz commit del .json y el .jpg y haz push a la rama main. Si el push a main es rechazado, haz push a la rama `claude/historias` y usa esa rama en el enlace del paso 6.
-6. Espera 30 segundos y comprueba con curl que `https://raw.githubusercontent.com/bryanhvtenis-afk/hv-tennis-historias/<rama>/historias/<archivo>.jpg` responde 200.
-7. Publica con la herramienta de Windsor `execute_action`: conector `instagram`, cuenta `17841470763111141`, acción `create_story`, con `image_url` igual a ese enlace.
+3. Crea `historias/AAAA-MM-DD-HHMM.json` con: etiqueta (máx. 20 caracteres), titulo (máx. 45), cuerpo (UNA frase corta, español de Ecuador, tono cercano de entrenador), datos (hasta 3 pares [etiqueta, valor]) y fuente (nombre corto). No pongas el campo fondo: el script elige una foto de la academia.
+4. Ejecuta `pip install pillow imageio-ffmpeg -q` si hace falta y luego `python render.py historias/<archivo>.json`. Crea un .jpg y un .mp4 de 10 segundos con música. Si da error de texto largo, acorta y repite.
+5. Haz commit del .json, el .jpg y el .mp4 y haz push a la rama main. Si el push a main es rechazado, haz push a la rama `claude/historias` y usa esa rama en el enlace del paso 6.
+6. Espera 30 segundos y comprueba con curl que `https://raw.githubusercontent.com/bryanhvtenis-afk/hv-tennis-historias/<rama>/historias/<archivo>.mp4` responde 200.
+7. Publica con la herramienta de Windsor `execute_action`: conector `instagram`, cuenta `17841470763111141`, acción `create_story`, con `video_url` igual al enlace del .mp4. Si Windsor rechaza el video, publica el .jpg con `image_url`.
 8. Agrega a `publicados.json` un objeto con fecha, tema, titulo, fuente y el media_id que devuelva Windsor. Haz commit y push.
 9. Si algo falla, no publiques nada a medias. Termina explicando el error.
