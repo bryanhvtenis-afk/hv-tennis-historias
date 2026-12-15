@@ -27,6 +27,12 @@ Aficionados al tenis en Ecuador y chicos de competición (juveniles) con sus pad
    - Si nada sirve, no pongas ninguno de los dos campos: el script usa una foto de la academia.
    Puedes combinar banderas con imagen libre.
 4. Ejecuta `pip install pillow imageio-ffmpeg -q` si hace falta y luego `python render.py historias/<archivo>.json`. Crea un .jpg y un .mp4 de 10 segundos con música. Si da error de texto largo, acorta y repite.
+4b. CONTROL DE CALIDAD (obligatorio, antes de subir nada). Abre el .jpg con la herramienta Read y revisa como si fueras el community manager de una academia seria. La historia pasa solo si cumple TODO:
+   - Coherencia: la imagen o las banderas tienen relación clara con la noticia; el titular, el cuerpo y los datos cuentan la misma historia; las fechas y nombres coinciden con la fuente.
+   - Valor: le dice algo útil o interesante a un aficionado o a un juvenil de competición en Ecuador (fecha que apuntar, resultado relevante, oportunidad, dato curioso con contexto). Nada de relleno ni obviedades.
+   - Profesional: ortografía y tildes correctas, sin mayúsculas raras, sin texto cortado, encimado o fuera de la caja, sin palabras en inglés innecesarias, tono cercano pero serio (máximo un signo de exclamación), crédito de la foto visible si aplica.
+   - Visual: el texto se lee bien, nada tapa el logo ni las banderas, la foto no está borrosa ni deformada.
+   Si algo falla, corrige el JSON (o cambia de imagen o de tema) y vuelve a renderizar. Tienes hasta 3 intentos. Si después de 3 intentos no pasa, NO publiques: borra los archivos de ese intento, no hagas commit de ellos y termina explicando por qué no publicaste. Es mejor no publicar que publicar algo mediocre.
 5. Haz commit del .json, el .jpg y el .mp4 y haz push a la rama main. Si el push a main es rechazado, haz push a la rama `claude/historias` y usa esa rama en el enlace del paso 6.
 6. Espera 30 segundos y comprueba con curl que `https://raw.githubusercontent.com/bryanhvtenis-afk/hv-tennis-historias/<rama>/historias/<archivo>.mp4` responde 200.
 7. Publica con la herramienta de Windsor `execute_action`: conector `instagram`, cuenta `17841470763111141`, acción `create_story`, con `video_url` igual al enlace del .mp4. Si Windsor rechaza el video, publica el .jpg con `image_url`.
