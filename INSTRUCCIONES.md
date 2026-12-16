@@ -9,6 +9,7 @@ Aficionados al tenis en Ecuador y chicos de competición (juveniles) con sus pad
 1. Torneos en Ecuador: Challengers ATP, WTA 125, torneos ITF juveniles (J30, J60...), circuito COSAT, torneos de la Federación Ecuatoriana de Tenis. Fechas, sedes, inscripciones, resultados.
 2. Tenistas ecuatorianos: resultados recientes y ranking (Andrés Andrade, Álvaro Guillén, Mell Reasco y otros).
 3. Grand Slams y grandes torneos: fechas, cuentas regresivas, campeones, datos curiosos.
+Da espacio al tenis femenino: al menos 1 de cada 3 historias debe tratar de jugadoras (Mell Reasco y otras ecuatorianas, Billie Jean King Cup, WTA, juveniles mujeres).
 4. Oportunidades para juveniles: cómo funciona el ranking ITF junior, becas universitarias, requisitos de torneos.
 
 ## Reglas de veracidad (obligatorias)
@@ -21,9 +22,10 @@ Aficionados al tenis en Ecuador y chicos de competición (juveniles) con sus pad
 1. Lee `publicados.json` y no repitas un tema publicado en los últimos 14 días.
 2. Investiga y elige el tema.
 3. Crea `historias/AAAA-MM-DD-HHMM.json` con este formato de UNA sola idea, poco texto: etiqueta (máx. 20 caracteres, p. ej. "COPA DAVIS 2027"), titulo (máx. 7 palabras, directo, sin punto final), dato (el número o fecha clave en muy pocos caracteres: "5-7 FEB", "6-1 6-0", "#216 ATP", "17 ENE"), detalle (una línea corta que explica el dato, máx. 45 caracteres) y fuente (nombre corto). NO uses los campos cuerpo ni datos.
-3b. Imagen de la historia (elige UNA opción):
+3b. Imagen de la historia (elige UNA opción, en este orden de preferencia):
+   - JUGADORES (preferida): si la noticia trata de tenistas concretos o de selecciones, usa sus fotos. Ejecuta `python foto_jugador.py "<nombre completo>"` por cada jugador (máximo 2). Abre las candidatas con Read y elige una donde se vea bien la cara, que sea reciente y de cancha o de torneo (no fotos de niñez ni de grupo). Comprueba que el nombre del archivo de Commons corresponde al jugador. Agrega `"jugadores": [{"archivo": ..., "credito": <copiado tal cual>, "nombre": "<nombre>", "pais": "<código ISO de 2 letras>"}]`. Para series entre países (Copa Davis, Billie Jean King Cup) usa al mejor rankeado de cada país o a un jugador ya convocado, y no digas en el texto que jugará si no está confirmado. Nunca uses fotos de jugadores que no vengan de foto_jugador.py.
    - Si el tema enfrenta a países o habla de un país (Copa Davis, Billie Jean King Cup, un tenista ecuatoriano en el exterior), agrega `"banderas": ["ec", "au"]` con los códigos ISO de 2 letras.
-   - Si no, busca una foto libre: `python buscar_imagen.py "<búsqueda en inglés: sede, estadio, trofeo, cancha o ciudad>" 6`. Mira cada candidata con la herramienta Read y elige una que tenga relación clara con el tema. Rechaza fotos donde la persona principal sea reconocible (no queremos que parezca que un tenista respalda la academia), con marcas de agua, borrosas o sin relación. Agrega `"imagen": {"archivo": "<archivo>", "credito": "<credito>"}` copiando exactamente el crédito que imprime el script.
+   - Si no hay jugador protagonista o no hay foto válida, busca una foto libre: `python buscar_imagen.py "<búsqueda en inglés: sede, estadio, trofeo, cancha o ciudad>" 6`. Mira cada candidata con la herramienta Read y elige una que tenga relación clara con el tema. Rechaza fotos con marcas de agua, borrosas o sin relación. Agrega `"imagen": {"archivo": "<archivo>", "credito": "<credito>"}` copiando exactamente el crédito que imprime el script.
    - Si nada sirve, no pongas ninguno de los dos campos: el script usa una foto de la academia.
    Puedes combinar banderas con imagen libre.
 4. Ejecuta `pip install pillow imageio-ffmpeg -q` si hace falta y luego `python render.py historias/<archivo>.json`. Crea un .jpg y un .mp4 de 8 segundos con música y animación. Si da error de texto largo, acorta y repite.

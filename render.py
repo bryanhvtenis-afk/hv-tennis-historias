@@ -14,6 +14,9 @@ Campos del JSON:
   imagen    (opcional) {"archivo": "historias/_candidatas/2.jpg", "credito": "Autor · CC BY 2.0"}
             foto libre de buscar_imagen.py; si falta se usa una foto de la academia
   banderas  (opcional) 1 o 2 códigos de país ISO de 2 letras, p. ej. ["ec", "au"]
+  jugadores (opcional) 1 o 2 fotos de tenistas de foto_jugador.py:
+            [{"archivo": "...", "credito": "...", "nombre": "Andrés Andrade", "pais": "ec"}, ...]
+            con 2 jugadores la pantalla se divide en dos con "VS"; reemplaza imagen y banderas
   fondo     (opcional) nombre de una foto de assets/fondos
 """
 import hashlib
@@ -75,15 +78,71 @@ def elegir_fondo(d):
     return fondos[h % len(fondos)]
 
 
-def capa_fondo(foto):
-    base = Image.new("RGB", (W, H), BG)
+def recortar(foto, ancho, alto):
     im = Image.open(foto).convert("RGB")
-    esc = max(W / im.width, FOTO_H / im.height)
+    esc = max(ancho / im.width, alto / im.height)
     im = im.resize((int(im.width * esc) + 1, int(im.height * esc) + 1), Image.LANCZOS)
-    x = (im.width - W) // 2
-    y = max(0, (im.height - FOTO_H) // 3)
-    base.paste(im.crop((x, y, x + W, y + FOTO_H)), (0, 0))
+    x = (im.width - ancho) // 2
+    y = max(0, int((im.height - alto) * 0.25))
+    return im.crop((x, y, x + ancho, y + alto))
+
+
+def capa_fondo(d, foto):
+    base = Image.new("RGB", (W, H), BG)
+    jug = d.get("jugadores") or []
+    if len(jug) == 2:
+        mitad = W // 2
+        base.paste(recortar(BASE / jug[0]["archivo"], mitad, FOTO_H), (0, 0))
+        base.paste(recortar(BASE / jug[1]["archivo"], W - mitad, FOTO_H), (mitad, 0))
+    elif len(jug) == 1:
+        base.paste(recortar(BASE / jug[0]["archivo"], W, FOTO_H), (0, 0))
+    else:
+        base.paste(recortar(foto, W, FOTO_H), (0, 0))
     return base
+
+
+def poner_jugadores(capa, jug):
+    """Divisor, VS y una ficha con bandera y nombre por jugador."""
+    if not jug:
+        return
+    dr = ImageDraw.Draw(capa)
+    f_nom = fuente("Archivo.ttf", 34, 800)
+    f_cr = fuente("Archivo.ttf", 20, 500)
+    mitad = W // 2
+    if len(jug) == 2:
+        dr.rectangle([mitad - 3, 0, mitad + 3, 770], fill=VERDE + (255,))
+        cx, cy, r = mitad, 610, 78
+        dr.ellipse([cx - r, cy - r, cx + r, cy + r], fill=BG + (255,), outline=VERDE + (255,), width=6)
+        f_vs = fuente("Anton-Regular.ttf", 76)
+        vw = dr.textlength("VS", font=f_vs)
+        dr.text((cx - vw / 2, cy - 52), "VS", font=f_vs, fill=BLANCO + (255,))
+        zonas = [(0, mitad), (mitad, W)]
+    else:
+        zonas = [(0, W)]
+    for (x0, x1), j in zip(zonas, jug):
+        nombre = j.get("nombre", "").upper()
+        ban = None
+        if j.get("pais"):
+            ban = bandera(j["pais"])
+            ban = ban.resize((int(ban.width * 40 / ban.height), 40), Image.LANCZOS)
+        ancho = dr.textlength(nombre, font=f_nom) + (ban.width + 16 if ban else 0) + 40
+        while ancho > (x1 - x0) - 40 and len(nombre) > 4:
+            nombre = nombre[:-1]
+            ancho = dr.textlength(nombre, font=f_nom) + (ban.width + 16 if ban else 0) + 40
+        x = int(x0 + ((x1 - x0) - ancho) / 2) if len(jug) == 2 else M
+        y = 790
+        dr.rounded_rectangle([x, y, x + ancho, y + 64], radius=32, fill=(10, 12, 9, 215))
+        xx = x + 20
+        if ban:
+            capa.alpha_composite(ban, (int(xx), y + 12))
+            xx += ban.width + 16
+        dr.text((xx, y + 12), nombre, font=f_nom, fill=BLANCO + (255,))
+        cr = "Foto: " + j.get("credito", "")
+        while dr.textlength(cr, font=f_cr) > (x1 - x0) - 40 and len(cr) > 10:
+            cr = cr[:-2]
+        cw = dr.textlength(cr, font=f_cr)
+        cxx = x0 + ((x1 - x0) - cw) / 2 if len(jug) == 2 else M
+        dr.text((cxx, y + 74), cr, font=f_cr, fill=(200, 208, 198, 255))
 
 
 # ---------- banderas ----------
@@ -152,13 +211,19 @@ def capa_estatica(d):
 
     f_tag = fuente("Archivo.ttf", 24, 600)
     tag = "Foto: " + d["imagen"]["credito"] if d.get("imagen") else "Foto: entrenamiento HV Tennis"
+    if d.get("jugadores"):
+        tag = ""
     while dr.textlength(tag, font=f_tag) > W - 2 * M - 180 and len(tag) > 20:
         tag = tag[:-2]
-    tw = dr.textlength(tag, font=f_tag)
-    dr.rounded_rectangle([W - M - tw - 30, 252, W - M, 296], radius=22, fill=(10, 12, 9, 170))
-    dr.text((W - M - tw - 15, 260), tag, font=f_tag, fill=(225, 232, 222, 255))
+    if tag:
+        tw = dr.textlength(tag, font=f_tag)
+        dr.rounded_rectangle([W - M - tw - 30, 252, W - M, 296], radius=22, fill=(10, 12, 9, 170))
+        dr.text((W - M - tw - 15, 260), tag, font=f_tag, fill=(225, 232, 222, 255))
 
-    poner_banderas(capa, d.get("banderas") or [])
+    if d.get("jugadores"):
+        poner_jugadores(capa, d["jugadores"][:2])
+    else:
+        poner_banderas(capa, d.get("banderas") or [])
 
     f_pie = fuente("Archivo.ttf", 36, 800)
     f_src = fuente("Archivo.ttf", 26, 500)
@@ -275,7 +340,7 @@ def render(ruta_json):
     if not d.get("dato") and d.get("datos"):
         d["dato"] = str(d["datos"][0][1])
     foto = elegir_fondo(d)
-    fondo = capa_fondo(foto)
+    fondo = capa_fondo(d, foto)
     estatica = capa_estatica(d)
     c_titulo, c_dato, esc = capas_texto(d)
 
