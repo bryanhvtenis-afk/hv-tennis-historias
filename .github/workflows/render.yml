@@ -1,0 +1,50 @@
+name: Renderizar historias
+
+on:
+  push:
+    branches: [main]
+    paths: ["historias/*.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: video/package-lock.json
+      - name: Instalar dependencias
+        working-directory: video
+        run: npm ci && npx remotion browser ensure
+      - name: Renderizar las historias que aún no tienen video
+        run: |
+          set -e
+          hechos=0
+          for f in historias/*.json; do
+            grep -q '"gancho"' "$f" || continue
+            mp4="${f%.json}.mp4"
+            [ -f "$mp4" ] && continue
+            echo "Renderizando $f"
+            (cd video && node render.mjs "../$f")
+            hechos=$((hechos+1))
+          done
+          echo "HECHOS=$hechos" >> $GITHUB_ENV
+      - name: Subir los videos
+        if: env.HECHOS != '0'
+        run: |
+          git config user.name "hv-historias-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add historias/
+          git commit -m "Video renderizado"
+          git pull --rebase
+          git push
