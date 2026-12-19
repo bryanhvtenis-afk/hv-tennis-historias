@@ -16,18 +16,17 @@ Da espacio al tenis femenino: al menos 1 de cada 3 historias debe tratar de juga
 - Usa WebSearch y publica solo datos confirmados en una fuente oficial (atptour.com, wtatennis.com, itftennis.com, sitio del torneo, FET) o en dos medios serios.
 - Nunca inventes resultados, fechas ni rankings. Si no puedes confirmar un dato, elige otro tema.
 - Prefiere noticias de los últimos 7 días o eventos de los próximos 60 días.
-- No uses fotos de medios, agencias ni redes sociales. Solo banderas, fotos libres de buscar_imagen.py (licencias CC0, dominio público o CC BY, siempre con su crédito) o las fotos de la academia.
+- No uses fotos de medios, agencias ni redes sociales. Solo fotos de jugadores de foto_jugador.py (con su crédito), banderas o el diseño gráfico del script.
 
 ## Pasos
 1. Lee `publicados.json` y no repitas un tema publicado en los últimos 14 días.
 2. Investiga y elige el tema.
 3. Crea `historias/AAAA-MM-DD-HHMM.json` con este formato de UNA sola idea, poco texto: etiqueta (máx. 20 caracteres, p. ej. "COPA DAVIS 2027"), titulo (máx. 7 palabras, directo, sin punto final), dato (el número o fecha clave en muy pocos caracteres: "5-7 FEB", "6-1 6-0", "#216 ATP", "17 ENE"), detalle (una línea corta que explica el dato, máx. 45 caracteres) y fuente (nombre corto). NO uses los campos cuerpo ni datos.
-3b. Imagen de la historia (elige UNA opción, en este orden de preferencia):
-   - JUGADORES (preferida): si la noticia trata de tenistas concretos o de selecciones, usa sus fotos. Ejecuta `python foto_jugador.py "<nombre completo>"` por cada jugador (máximo 2). Abre las candidatas con Read y elige una donde se vea bien la cara, que sea reciente y de cancha o de torneo (no fotos de niñez ni de grupo). Comprueba que el nombre del archivo de Commons corresponde al jugador. Agrega `"jugadores": [{"archivo": ..., "credito": <copiado tal cual>, "nombre": "<nombre>", "pais": "<código ISO de 2 letras>"}]`. Para series entre países (Copa Davis, Billie Jean King Cup) usa al mejor rankeado de cada país o a un jugador ya convocado, y no digas en el texto que jugará si no está confirmado. Nunca uses fotos de jugadores que no vengan de foto_jugador.py.
-   - Si el tema enfrenta a países o habla de un país (Copa Davis, Billie Jean King Cup, un tenista ecuatoriano en el exterior), agrega `"banderas": ["ec", "au"]` con los códigos ISO de 2 letras.
-   - Si no hay jugador protagonista o no hay foto válida, busca una foto libre: `python buscar_imagen.py "<búsqueda en inglés: sede, estadio, trofeo, cancha o ciudad>" 6`. Mira cada candidata con la herramienta Read y elige una que tenga relación clara con el tema. Rechaza fotos con marcas de agua, borrosas o sin relación. Agrega `"imagen": {"archivo": "<archivo>", "credito": "<credito>"}` copiando exactamente el crédito que imprime el script.
-   - Si nada sirve, no pongas ninguno de los dos campos: el script usa una foto de la academia.
-   Puedes combinar banderas con imagen libre.
+3b. Imagen de la historia. NUNCA uses fotos de la academia ni de Bryan (ya no existen en el repositorio). Elige UNA opción, en este orden:
+   - JUGADORES (preferida cuando la noticia trata de tenistas concretos o de selecciones). Ejecuta `python foto_jugador.py "<nombre completo>"` por cada jugador (máximo 2). Primero busca en la biblioteca `assets/jugadores/` (fotos libres ya revisadas, con crédito y país), que funciona sin internet; si el jugador no está ahí intenta Wikimedia, que en la nube puede estar bloqueado. Si imprime SIN_FOTO, no insistas. Abre la foto con Read para confirmar que se ve bien. Agrega `"jugadores": [{"archivo": ..., "credito": <copiado tal cual>, "nombre": "<nombre>", "pais": "<código ISO>"}]`. Para series entre países usa al mejor rankeado de cada país que esté en la biblioteca, y no digas en el texto que jugará si no está confirmado. Nunca uses fotos de jugadores que no vengan de foto_jugador.py.
+   - BANDERAS: si el tema enfrenta a países o habla de un país y no hay fotos de jugadores, agrega `"banderas": ["ec", "au"]`. Todas las banderas del mundo ya están en `assets/banderas/` (código ISO de 2 letras en minúsculas).
+   - DISEÑO GRÁFICO (por defecto): si no hay jugadores ni banderas, no pongas ningún campo de imagen. El script dibuja una cancha en perspectiva con la superficie y los colores del torneo, una pelota y el dato gigante de fondo. Agrega `"tema"` para elegir la paleta: "ao" (Australian Open, azul), "rg" (Roland Garros, arcilla), "wim" (Wimbledon, verde y morado), "uso" (US Open), "ecuador", "nacional" (Copa Davis, Billie Jean King Cup, United Cup), "wta", "atp", "juvenil" o "hv". Si no lo pones, el script lo deduce del texto.
+   - No uses buscar_imagen.py: en la nube no tiene acceso a internet.
 4. Ejecuta `pip install pillow imageio-ffmpeg -q` si hace falta y luego `python render.py historias/<archivo>.json`. Crea un .jpg y un .mp4 de 8 segundos con música y animación. Si da error de texto largo, acorta y repite.
 4b. CONTROL DE CALIDAD (obligatorio, antes de subir nada). Abre el .jpg con la herramienta Read y revisa como si fueras el community manager de una academia seria. La historia pasa solo si cumple TODO:
    - Coherencia: la imagen o las banderas tienen relación clara con la noticia; el titular, el cuerpo y los datos cuentan la misma historia; las fechas y nombres coinciden con la fuente.
@@ -41,3 +40,6 @@ Da espacio al tenis femenino: al menos 1 de cada 3 historias debe tratar de juga
 7. Publica con la herramienta de Windsor `execute_action`: conector `instagram`, cuenta `17841470763111141`, acción `create_story`, con `video_url` igual al enlace del .mp4. Si Windsor rechaza el video, publica el .jpg con `image_url`.
 8. Agrega a `publicados.json` un objeto con fecha, tema, titulo, fuente y el media_id que devuelva Windsor. Haz commit y push.
 9. Si algo falla, no publiques nada a medias. Termina explicando el error.
+
+## Si algo de la red falla
+La nube bloquea varios sitios (flagcdn, Wikimedia, Openverse, algunos diarios). Todo lo necesario para diseñar ya está dentro del repositorio. Si un sitio de noticias no abre, usa los resultados de WebSearch y otra fuente.

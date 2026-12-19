@@ -1,0 +1,266 @@
+[
+ {
+  "nombre": "Andrés Andrade",
+  "clave": "andres andrade",
+  "pais": "ec",
+  "archivo": "assets/jugadores/andres-andrade.jpg",
+  "credito": "si.robi · CC BY-SA 4.0 · Wikimedia",
+  "commons": "Andrade WMQ26 (7) (55467163324).jpg"
+ },
+ {
+  "nombre": "Emilio Gómez",
+  "clave": "emilio gomez",
+  "pais": "ec",
+  "archivo": "assets/jugadores/emilio-gomez.jpg",
+  "credito": "Hameltion · CC BY-SA 4.0 · Wikimedia",
+  "commons": "Emilio Gómez (2023 Cary) 06.jpg"
+ },
+ {
+  "nombre": "Roberto Quiroz",
+  "clave": "roberto quiroz",
+  "pais": "ec",
+  "archivo": "assets/jugadores/roberto-quiroz.jpg",
+  "credito": "si.robi · CC BY-SA 2.0 · Wikimedia",
+  "commons": "Quiroz RGQ19 (49) (48002673156).jpg"
+ },
+ {
+  "nombre": "Diego Hidalgo",
+  "clave": "diego hidalgo",
+  "pais": "ec",
+  "archivo": "assets/jugadores/diego-hidalgo.jpg",
+  "credito": "Jmmuguerza · CC BY-SA 4.0 · Wikimedia",
+  "commons": "2022 Wimbledon 1st round 2022-06-53 (cropped).jpg"
+ },
+ {
+  "nombre": "Mell Reasco",
+  "clave": "mell reasco",
+  "pais": "ec",
+  "archivo": "assets/jugadores/mell-reasco.jpg",
+  "credito": "Agencia de Noticias ANDES · CC BY-SA 2.0 · Wikimedia",
+  "commons": "MELL REASCO (35038385872) (cropped).jpg"
+ },
+ {
+  "nombre": "Jannik Sinner",
+  "clave": "jannik sinner",
+  "pais": "it",
+  "archivo": "assets/jugadores/jannik-sinner.jpg",
+  "credito": "The White House derivative work: Kacir · Public domain · Wikimedia",
+  "commons": "Jannik Sinner US Open 2025 (cropped).jpg"
+ },
+ {
+  "nombre": "Carlos Alcaraz",
+  "clave": "carlos alcaraz",
+  "pais": "es",
+  "archivo": "assets/jugadores/carlos-alcaraz.jpg",
+  "credito": "Like tears in rain derivative work: Kaci · CC BY-SA 4.0 · Wikimedia",
+  "commons": "Carlos Alcaraz Roland Garros 2025 (cropped).jpg"
+ },
+ {
+  "nombre": "Novak Djokovic",
+  "clave": "novak djokovic",
+  "pais": "rs",
+  "archivo": "assets/jugadores/novak-djokovic.jpg",
+  "credito": "Andymiah · CC BY-SA 4.0 · Wikimedia",
+  "commons": "Novak Djokovic Paris 2024 Olympic Games (cropped).jpg"
+ },
+ {
+  "nombre": "Taylor Fritz",
+  "clave": "taylor fritz",
+  "pais": "us",
+  "archivo": "assets/jugadores/taylor-fritz.jpg",
+  "credito": "si.robi · CC BY-SA 2.0 · Wikimedia",
+  "commons": "Fritz RG19 (23) (48199372707).jpg"
+ },
+ {
+  "nombre": "Alex de Minaur",
+  "clave": "alex de minaur",
+  "pais": "au",
+  "archivo": "assets/jugadores/alex-de-minaur.jpg",
+  "credito": "si.robi · CC BY-SA 2.0 · Wikimedia",
+  "commons": "De Minaur RG19 (23) (48199315646).jpg"
+ },
+ {
+  "nombre": "Jack Draper",
+  "clave": "jack draper",
+  "pais": "gb",
+  "archivo": "assets/jugadores/jack-draper.jpg",
+  "credito": "Carine06 from UK · CC BY-SA 2.0 · Wikimedia",
+  "commons": "Jack Draper (50088332011).jpg"
+ },
+ {
+  "nombre": "Lorenzo Musetti",
+  "clave": "lorenzo musetti",
+  "pais": "it",
+  "archivo": "assets/jugadores/lorenzo-musetti.jpg",
+  "credito": "si.robi · CC BY-SA 2.0 · Wikimedia",
+  "commons": "Musetti MCM22 (52) (52036662724).jpg"
+ },
+ {
+  "nombre": "Ben Shelton",
+  "clave": "ben shelton",
+  "pais": "us",
+  "archivo": "assets/jugadores/ben-shelton.jpg",
+  "credito": "si.robi · CC BY-SA 2.0 · Wikimedia",
+  "commons": "Shelton MCM23 (27) (52883150181).jpg"
+ },
+ {
+  "nombre": "Holger Rune",
+  "clave": "holger rune",
+  "pais": "dk",
+  "archivo": "assets/jugadores/holger-rune.jpg",
+  "credito": "si.robi · CC BY-SA 2.0 · Wikimedia",
+  "commons": "Rune RG22 (4) (52144534990).jpg"
+ },
+ {
+  "nombre": "Casper Ruud",
+  "clave": "casper ruud",
+  "pais": "no",
+  "archivo": "assets/jugadores/casper-ruud.jpg",
+  "credito": "si.robi · CC BY-SA 2.0 · Wikimedia",
+  "commons": "Ruud MCM22 (31) (52036646944).jpg"
+ },
+ {
+  "nombre": "Daniil Medvedev",
+  "clave": "daniil medvedev",
+  "pais": "ru",
+  "archivo": "assets/jugadores/daniil-medvedev.jpg",
+  "credito": "LacosteWiki · CC BY-SA 4.0 · Wikimedia",
+  "commons": "Danill Medvedev Miami 2019 (cropped).jpg"
+ },
+ {
+  "nombre": "Francisco Cerúndolo",
+  "clave": "francisco cerundolo",
+  "pais": "ar",
+  "archivo": "assets/jugadores/francisco-cerundolo.jpg",
+  "credito": "si.robi · CC BY-SA 2.0 · Wikimedia",
+  "commons": "Cerundolo MCM23 (21) (52883527185) (cropped).jpg"
+ },
+ {
+  "nombre": "Sebastián Báez",
+  "clave": "sebastian baez",
+  "pais": "ar",
+  "archivo": "assets/jugadores/sebastian-baez.jpg",
+  "credito": "si.robi · CC BY-SA 2.0 · Wikimedia",
+  "commons": "Baez RG22 (6) (52144105338).jpg"
+ },
+ {
+  "nombre": "Nicolás Jarry",
+  "clave": "nicolas jarry",
+  "pais": "cl",
+  "archivo": "assets/jugadores/nicolas-jarry.jpg",
+  "credito": "Diliff · CC BY 3.0 · Wikimedia",
+  "commons": "Nicolás Jarry 8, 2015 Wimbledon Qualifying - Diliff.jpg"
+ },
+ {
+  "nombre": "Alejandro Tabilo",
+  "clave": "alejandro tabilo",
+  "pais": "cl",
+  "archivo": "assets/jugadores/alejandro-tabilo.jpg",
+  "credito": "si.robi · CC BY-SA 2.0 · Wikimedia",
+  "commons": "Tabilo RGQ23 (52942983162).jpg"
+ },
+ {
+  "nombre": "Aryna Sabalenka",
+  "clave": "aryna sabalenka",
+  "pais": "by",
+  "archivo": "assets/jugadores/aryna-sabalenka.jpg",
+  "credito": "Ocoudis derivative work: Kacir · CC0 · Wikimedia",
+  "commons": "Aryna Sabalenka Trophy US Open 2024 (cropped).jpg"
+ },
+ {
+  "nombre": "Iga Świątek",
+  "clave": "iga swiatek",
+  "pais": "pl",
+  "archivo": "assets/jugadores/iga-swiatek.jpg",
+  "credito": "Hameltion · CC BY-SA 4.0 · Wikimedia",
+  "commons": "Iga Swiatek 2023 Cropped + Retouched.jpg"
+ },
+ {
+  "nombre": "Coco Gauff",
+  "clave": "coco gauff",
+  "pais": "us",
+  "archivo": "assets/jugadores/coco-gauff.jpg",
+  "credito": "Rick Munroe · CC BY-SA 4.0 · Wikimedia",
+  "commons": "Coco Gauff Miami Open.jpg"
+ },
+ {
+  "nombre": "Elena Rybakina",
+  "clave": "elena rybakina",
+  "pais": "kz",
+  "archivo": "assets/jugadores/elena-rybakina.jpg",
+  "credito": "Hameltion derivative work: Kacir · CC BY-SA 4.0 · Wikimedia",
+  "commons": "Elena Rybakina (2025 DC Open) 07 (cropped2).jpg"
+ },
+ {
+  "nombre": "Jessica Pegula",
+  "clave": "jessica pegula",
+  "pais": "us",
+  "archivo": "assets/jugadores/jessica-pegula.jpg",
+  "credito": "Hameltion · CC BY-SA 4.0 · Wikimedia",
+  "commons": "Jessica Pegula (2025 DC Open) 05 (cropped).jpg"
+ },
+ {
+  "nombre": "Jasmine Paolini",
+  "clave": "jasmine paolini",
+  "pais": "it",
+  "archivo": "assets/jugadores/jasmine-paolini.jpg",
+  "credito": "Nuță Lucian from Cluj-Napoca, Romania · CC BY-SA 2.0 · Wikimedia",
+  "commons": "Transylvania Open 2022 WTA 250 (52503041088) (Paolini).jpg"
+ },
+ {
+  "nombre": "Madison Keys",
+  "clave": "madison keys",
+  "pais": "us",
+  "archivo": "assets/jugadores/madison-keys.jpg",
+  "credito": "Hameltion · CC BY-SA 4.0 · Wikimedia",
+  "commons": "Madison Keys (2023 DC Open) 01a (cropped2).jpg"
+ },
+ {
+  "nombre": "Mirra Andreeva",
+  "clave": "mirra andreeva",
+  "pais": "ru",
+  "archivo": "assets/jugadores/mirra-andreeva.jpg",
+  "credito": "si.robi · CC BY-SA 2.0 · Wikimedia",
+  "commons": "Andreeva M. WMQ23 (53062105200).jpg"
+ },
+ {
+  "nombre": "Amanda Anisimova",
+  "clave": "amanda anisimova",
+  "pais": "us",
+  "archivo": "assets/jugadores/amanda-anisimova.jpg",
+  "credito": "si.robi · CC BY-SA 2.0 · Wikimedia",
+  "commons": "Anisimova RG19 (32) (48199400552).jpg"
+ },
+ {
+  "nombre": "Beatriz Haddad Maia",
+  "clave": "beatriz haddad maia",
+  "pais": "br",
+  "archivo": "assets/jugadores/beatriz-haddad-maia.jpg",
+  "credito": "si.robi · CC BY-SA 2.0 · Wikimedia",
+  "commons": "Haddad Maia RG22 (26) (52144575210).jpg"
+ },
+ {
+  "nombre": "Camila Osorio",
+  "clave": "camila osorio",
+  "pais": "co",
+  "archivo": "assets/jugadores/camila-osorio.jpg",
+  "credito": "Carine06 · CC BY-SA 2.0 · Wikimedia",
+  "commons": "Osorio Serrano WM21 (51281034182) (cropped).jpg"
+ },
+ {
+  "nombre": "Emiliana Arango",
+  "clave": "emiliana arango",
+  "pais": "co",
+  "archivo": "assets/jugadores/emiliana-arango.jpg",
+  "credito": "Hameltion · CC BY-SA 4.0 · Wikimedia",
+  "commons": "Emiliana Arango (2023 US Open) 03 (cropped).jpg"
+ },
+ {
+  "nombre": "İpek Öz",
+  "clave": "ipek oz",
+  "pais": "tr",
+  "archivo": "assets/jugadores/ipek-oz.jpg",
+  "credito": "si.robi · CC BY-SA 2.0 · Wikimedia",
+  "commons": "Oz RGQ22 (3) (52130043535).jpg"
+ }
+]

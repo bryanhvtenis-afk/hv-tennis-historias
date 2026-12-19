@@ -88,11 +88,28 @@ def fotos_categoria(entidad, limite=4):
     return titulos[: limite + 4]
 
 
+def en_biblioteca(nombre):
+    """Busca primero en assets/jugadores/index.json (fotos ya revisadas, sin internet)."""
+    indice = BASE / "assets" / "jugadores" / "index.json"
+    if not indice.exists():
+        return None
+    q = unicodedata.normalize("NFKD", nombre).encode("ascii", "ignore").decode().lower().strip()
+    for j in json.loads(indice.read_text(encoding="utf-8")):
+        if q == j["clave"] or (len(q.split()) > 1 and (q in j["clave"] or j["clave"] in q)):
+            return j
+    return None
+
+
 def main():
     nombre = sys.argv[1]
+    j = en_biblioteca(nombre)
+    if j:
+        print(json.dumps({"archivo": j["archivo"], "credito": j["credito"], "nombre": j["nombre"],
+                          "pais": j["pais"], "origen": "biblioteca"}, ensure_ascii=False))
+        return
     try:
         entidad, etiqueta = buscar_entidad(nombre)
-    except RuntimeError:
+    except Exception:
         entidad = None
     if not entidad:
         print("SIN_FOTO")
@@ -111,7 +128,7 @@ def main():
         print(json.dumps({"archivo": str(archivo.relative_to(BASE)).replace("\\", "/"),
                           "credito": info["credito"], "nombre": etiqueta, "wikidata": entidad,
                           "commons": t}, ensure_ascii=False))
-        if n >= 4:
+        if n >= (int(sys.argv[2]) if len(sys.argv) > 2 else 4):
             break
     if n == 0:
         print("SIN_FOTO")

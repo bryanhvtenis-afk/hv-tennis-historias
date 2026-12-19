@@ -27,7 +27,7 @@ import sys
 import urllib.request
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 BASE = Path(__file__).parent
 W, H = 1080, 1920
@@ -68,14 +68,40 @@ def partir(draw, texto, f, ancho):
 
 # ---------- fondo ----------
 
+# Paleta por tema: (arriba, abajo, superficie, borde de cancha, acento)
+TEMAS = {
+    "ao":       ((8, 32, 74), (4, 14, 34), (24, 104, 196), (14, 70, 140), (96, 200, 255)),
+    "rg":       ((92, 36, 16), (28, 10, 4), (196, 96, 48), (150, 66, 30), (255, 170, 92)),
+    "wim":      ((34, 14, 58), (10, 22, 14), (58, 128, 62), (40, 96, 44), (200, 160, 255)),
+    "uso":      ((10, 26, 70), (4, 10, 30), (46, 96, 176), (52, 120, 76), (255, 214, 64)),
+    "ecuador":  ((10, 24, 70), (4, 10, 30), (30, 70, 160), (20, 48, 120), (255, 210, 0)),
+    "nacional": ((14, 18, 40), (6, 8, 18), (40, 64, 140), (28, 44, 100), (255, 255, 255)),
+    "wta":      ((60, 10, 60), (16, 4, 20), (150, 40, 130), (110, 28, 96), (255, 120, 220)),
+    "atp":      ((8, 30, 60), (4, 12, 26), (20, 90, 150), (14, 64, 110), (0, 200, 255)),
+    "juvenil":  ((4, 50, 50), (2, 16, 18), (20, 140, 120), (14, 100, 88), (120, 255, 200)),
+    "hv":       ((14, 40, 18), (6, 10, 6), (40, 120, 60), (28, 90, 44), (55, 222, 43)),
+}
+CLAVES_TEMA = [("australian", "ao"), ("melbourne", "ao"), ("roland", "rg"), ("garros", "rg"),
+               ("arcilla", "rg"), ("wimbledon", "wim"), ("us open", "uso"), ("davis", "nacional"),
+               ("billie", "nacional"), ("united cup", "nacional"), ("ecuador", "ecuador"),
+               ("wta", "wta"), ("atp", "atp"), ("junior", "juvenil"), ("juvenil", "juvenil"),
+               ("itf", "juvenil"), ("wtn", "juvenil")]
+
+
+def tema(d):
+    if d.get("tema") in TEMAS:
+        return TEMAS[d["tema"]]
+    texto = (d.get("etiqueta", "") + " " + d.get("titulo", "")).lower()
+    for clave, t in CLAVES_TEMA:
+        if clave in texto:
+            return TEMAS[t]
+    return TEMAS["hv"]
+
+
 def elegir_fondo(d):
     if d.get("imagen"):
         return BASE / d["imagen"]["archivo"]
-    if d.get("fondo"):
-        return BASE / "assets" / "fondos" / d["fondo"]
-    fondos = sorted((BASE / "assets" / "fondos").glob("*.jpg"))
-    h = int(hashlib.md5(d["titulo"].encode("utf-8")).hexdigest(), 16)
-    return fondos[h % len(fondos)]
+    return None
 
 
 def recortar(foto, ancho, alto):
@@ -87,9 +113,111 @@ def recortar(foto, ancho, alto):
     return im.crop((x, y, x + ancho, y + alto))
 
 
+def degradado(c1, c2):
+    import numpy as np
+    t = np.linspace(0, 1, H)[:, None, None] ** 1.2
+    arr = (np.array(c1) * (1 - t) + np.array(c2) * t).repeat(W, axis=1)
+    return Image.fromarray(arr.astype("uint8"))
+
+
+def cancha(im, superficie, borde):
+    """Cancha de tenis en perspectiva, vista desde el fondo."""
+    dr = ImageDraw.Draw(im, "RGBA")
+    yf, yn = 300, 1240
+    wf, wn = 360, 1500
+    cx = W / 2
+
+    def P(u, v):
+        y = yf + (yn - yf) * v
+        half = wf / 2 + (wn - wf) / 2 * v
+        return (cx + (u - 0.5) * 2 * half, y)
+
+    e = 0.18
+    dr.polygon([P(-e, -0.08), P(1 + e, -0.08), P(1 + e, 1.1), P(-e, 1.1)], fill=borde + (255,))
+    dr.polygon([P(0, 0), P(1, 0), P(1, 1), P(0, 1)], fill=superficie + (255,))
+    linea = (255, 255, 255, 235)
+
+    def ancho(v):
+        return max(2, int(3 + 7 * v))
+
+    sing = (10.97 - 8.23) / 2 / 10.97
+    serv = (11.885 - 6.40) / 23.77
+    for v in (0, 1):
+        dr.line([P(0, v), P(1, v)], fill=linea, width=ancho(v))
+    for u in (0, 1, sing, 1 - sing):
+        dr.line([P(u, 0), P(u, 1)], fill=linea, width=ancho(0.5))
+    for v in (serv, 1 - serv):
+        dr.line([P(sing, v), P(1 - sing, v)], fill=linea, width=ancho(v))
+    dr.line([P(0.5, serv), P(0.5, 1 - serv)], fill=linea, width=ancho(0.5))
+    a, b = P(-0.04, 0.5), P(1.04, 0.5)
+    alto_red = 46
+    dr.polygon([a, b, (b[0], b[1] - alto_red), (a[0], a[1] - alto_red)], fill=(10, 12, 10, 150))
+    for i in range(0, int(b[0] - a[0]), 14):
+        dr.line([(a[0] + i, a[1]), (a[0] + i, a[1] - alto_red)], fill=(255, 255, 255, 40), width=1)
+    dr.line([(a[0], a[1] - alto_red), (b[0], b[1] - alto_red)], fill=(255, 255, 255, 255), width=7)
+
+
+def pelota(im, cx, cy, r):
+    """Pelota de tenis con sombreado y costura."""
+    import numpy as np
+    tam = 2 * r
+    yy, xx = np.mgrid[0:tam, 0:tam]
+    dx, dy = (xx - r) / r, (yy - r) / r
+    dist = np.sqrt(dx ** 2 + dy ** 2)
+    luz = np.clip(1.15 - np.sqrt((dx + 0.35) ** 2 + (dy + 0.4) ** 2) * 0.75, 0.35, 1.15)
+    base = np.array([214, 240, 70])
+    rgb = np.clip(base[None, None, :] * luz[..., None], 0, 255)
+    alpha = np.clip((1 - dist) * r, 0, 1) * 255
+    bola = Image.fromarray(np.dstack([rgb, alpha]).astype("uint8"))
+    dd = ImageDraw.Draw(bola)
+    w = max(4, r // 14)
+    dd.arc([-r * 0.9, -r * 0.15, r * 1.05, r * 1.85], 290, 70, fill=(250, 252, 245, 255), width=w)
+    dd.arc([r * 0.95, -r * 0.85, r * 2.9, r * 1.15], 110, 250, fill=(250, 252, 245, 255), width=w)
+    mascara = Image.fromarray(alpha.astype("uint8"))
+    bola.putalpha(mascara)
+    # sombra sobre la cancha, lejos de la pelota (está en el aire)
+    sw, sh = int(tam * 0.9), int(tam * 0.22)
+    sombra = Image.new("RGBA", (sw + 60, sh + 60), (0, 0, 0, 0))
+    ImageDraw.Draw(sombra).ellipse([30, 30, sw + 30, sh + 30], fill=(0, 0, 0, 110))
+    im.alpha_composite(sombra.filter(ImageFilter.GaussianBlur(16)), (int(cx - sw / 2 - 30), int(cy + r * 2.6)))
+    # estela de movimiento
+    estela = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    de = ImageDraw.Draw(estela)
+    for k in range(1, 7):
+        t = k / 7
+        ex = cx - 520 * (1 - t)
+        ey = cy + 260 * (1 - t) ** 2 - 40 * (1 - t)
+        rr = r * (0.35 + 0.5 * t)
+        de.ellipse([ex - rr, ey - rr, ex + rr, ey + rr], fill=(214, 240, 70, int(10 + 30 * t)))
+    im.alpha_composite(estela.filter(ImageFilter.GaussianBlur(6)))
+    im.alpha_composite(bola, (int(cx - r), int(cy - r)))
+
+
+def fondo_grafico(d):
+    arriba, abajo, superficie, borde, acento = tema(d)
+    im = degradado(arriba, abajo).convert("RGBA")
+    capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    dr = ImageDraw.Draw(capa)
+    for x in range(-H, W, 46):
+        dr.line([(x, 0), (x + H, H)], fill=(255, 255, 255, 9), width=14)
+    grande = (d.get("dato") or d.get("etiqueta") or "").upper().split(" ")[0][:6]
+    if grande:
+        f = fuente("Anton-Regular.ttf", 520)
+        gw = dr.textlength(grande, font=f)
+        dr.text(((W - gw) / 2, 0), grande, font=f, fill=(0, 0, 0, 0),
+                stroke_width=4, stroke_fill=acento + (70,))
+    im = Image.alpha_composite(im, capa)
+    cancha(im, superficie, borde)
+    if not d.get("banderas"):
+        pelota(im, 790, 430, 118)
+    return im.convert("RGB")
+
+
 def capa_fondo(d, foto):
-    base = Image.new("RGB", (W, H), BG)
     jug = d.get("jugadores") or []
+    if not jug and foto is None:
+        return fondo_grafico(d)
+    base = Image.new("RGB", (W, H), BG)
     if len(jug) == 2:
         mitad = W // 2
         base.paste(recortar(BASE / jug[0]["archivo"], mitad, FOTO_H), (0, 0))
@@ -193,16 +321,20 @@ def capa_estatica(d):
     """Degradado, logo, crédito de la foto, banderas y pie."""
     capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     gd = ImageDraw.Draw(capa)
+    grafico = not d.get("jugadores") and not d.get("imagen")
+    oscuro = tema(d)[1] if grafico else BG
+    ini, fin = (880, FOTO_H + 80) if grafico else (650, FOTO_H)
+    base_a = 0 if grafico else 30
     for y in range(H):
         if y < 200:
             a = 120 - y * 0.45
-        elif y < 650:
-            a = 30
-        elif y < FOTO_H:
-            a = 30 + (y - 650) / (FOTO_H - 650) * 225
+        elif y < ini:
+            a = base_a
+        elif y < fin:
+            a = base_a + (y - ini) / (fin - ini) * (255 - base_a)
         else:
             a = 255
-        gd.line([(0, y), (W, y)], fill=BG + (int(max(0, min(255, a))),))
+        gd.line([(0, y), (W, y)], fill=oscuro + (int(max(0, min(255, a))),))
     dr = ImageDraw.Draw(capa)
     dr.rectangle([0, 0, 12, H], fill=VERDE)
 
@@ -210,7 +342,7 @@ def capa_estatica(d):
     capa.paste(logo, (M - 8, 214))
 
     f_tag = fuente("Archivo.ttf", 24, 600)
-    tag = "Foto: " + d["imagen"]["credito"] if d.get("imagen") else "Foto: entrenamiento HV Tennis"
+    tag = "Foto: " + d["imagen"]["credito"] if d.get("imagen") else ""
     if d.get("jugadores"):
         tag = ""
     while dr.textlength(tag, font=f_tag) > W - 2 * M - 180 and len(tag) > 20:
@@ -282,7 +414,8 @@ def capas_texto(d):
     if d.get("dato"):
         y += 40
         f_dato = fuente("Anton-Regular.ttf", int(130 * esc))
-        dr2.text((M, y - int(14 * esc)), d["dato"].upper(), font=f_dato, fill=VERDE)
+        acento = tema(d)[4] if not d.get("jugadores") and not d.get("imagen") else VERDE
+        dr2.text((M, y - int(14 * esc)), d["dato"].upper(), font=f_dato, fill=acento)
         y += int(130 * esc) + 20
         if d.get("detalle"):
             f_det = fuente("Archivo.ttf", 38, 600)
@@ -359,7 +492,7 @@ def render(ruta_json):
     finally:
         for p in tmps:
             p.unlink(missing_ok=True)
-    print(ruta.with_suffix(".jpg"), ruta.with_suffix(".mp4"), "escala", round(esc, 2), "fondo", foto.name)
+    print(ruta.with_suffix(".jpg"), ruta.with_suffix(".mp4"), "escala", round(esc, 2), "fondo", foto.name if foto else "grafico")
 
 
 if __name__ == "__main__":
