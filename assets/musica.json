@@ -1,0 +1,12 @@
+{
+ "musica-2.mp3": {
+  "bpm": 160.4,
+  "primer_golpe": 0.157,
+  "duracion": 20.04
+ },
+ "musica.mp3": {
+  "bpm": 129.3,
+  "primer_golpe": 0.435,
+  "duracion": 30.04
+ }
+}

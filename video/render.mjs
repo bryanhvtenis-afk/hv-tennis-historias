@@ -25,7 +25,7 @@ copiar("fonts/Archivo.ttf", "fonts/Archivo.ttf");
 copiar("assets/logo.jpg", "logo.jpg");
 copiar("assets/musica.mp3", "musica.mp3");
 copiar("assets/musica-2.mp3", "musica-2.mp3");
-for (const s of ["hit", "whoosh", "pop", "tick"]) copiar(`assets/sfx/${s}.wav`, `sfx/${s}.wav`);
+for (const s of ["hit", "whoosh", "pop", "tick", "riser", "impacto"]) copiar(`assets/sfx/${s}.wav`, `sfx/${s}.wav`);
 const paises = new Set([...(d.banderas || []), ...[...(d.jugadores || []), ...(d.lista || [])].map((j) => j.pais).filter(Boolean)]);
 for (const p of paises) copiar(`assets/banderas/${p}.png`, `banderas/${p}.png`);
 for (const j of d.jugadores || []) copiar(j.archivo, j.archivo);
@@ -35,13 +35,20 @@ fs.mkdirSync(path.dirname(props), { recursive: true });
 fs.writeFileSync(props, JSON.stringify(d));
 
 const salida = entrada.replace(/\.json$/, ".mp4");
+const crudo = path.join(aqui, "out", "crudo.mp4");
 const npx = process.platform === "win32" ? "npx.cmd" : "npx";
-execFileSync(npx, ["remotion", "render", "src/index.jsx", "Historia", salida, `--props=${props}`,
-  "--codec=h264", "--crf=20", "--log=error"], { cwd: aqui, stdio: "inherit", shell: process.platform === "win32" });
+const op = { cwd: aqui, stdio: "inherit", shell: process.platform === "win32" };
+execFileSync(npx, ["remotion", "render", "src/index.jsx", "Historia", crudo, `--props=${props}`,
+  "--codec=h264", "--crf=20", "--log=error"], op);
+
+// masterizado: volumen estándar de redes (-14 LUFS), picos por debajo de -1 dB, sin tocar la imagen
+execFileSync(npx, ["remotion", "ffmpeg", "-y", "-loglevel", "error", "-i", crudo,
+  "-af", "loudnorm=I=-14:TP=-1.0:LRA=9", "-ar", "48000", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+  "-movflags", "+faststart", salida], op);
 
 // imágenes para el control de calidad: el cuadro 0 (lo primero que se ve) y un cuadro de cada escena
-const { aEscenas, planear } = await import("./src/plan.js");
-const plan = planear(aEscenas(d));
+const { aEscenas, planear, elegirPista } = await import("./src/plan.js");
+const plan = planear(aEscenas(d), elegirPista(d));
 const cuadros = [["e0", 0], ...plan.map((e, i) => [`e${i + 1}`, e.desde + Math.min(e.dur - 3, Math.round(e.dur * 0.7))])];
 for (const [nombre, cuadro] of cuadros) {
   execFileSync(npx, ["remotion", "ffmpeg", "-y", "-loglevel", "error", "-ss", (cuadro / 30).toFixed(3), "-i", salida,
