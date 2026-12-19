@@ -57,5 +57,25 @@
   "cta_accion": "Escríbenos CLASE por DM",
   "fuente": "Tennis Australia",
   "media_id": "18135060307904419"
+ },
+ {
+  "fecha": "2026-12-19",
+  "tema": "Ranking ATP final 2026: Zverev #1",
+  "titulo": "Así terminó el ranking ATP 2026",
+  "gancho": "El nuevo *rey* del tenis",
+  "tema_color": "atp",
+  "cta_accion": "Responde con tu favorito",
+  "fuente": "ATP Tour",
+  "media_id": "18111429242636899"
+ },
+ {
+  "fecha": "2026-12-19",
+  "tema": "Premio campeón Australian Open 2026 A$4.15M",
+  "titulo": "Premio al campeón 2026",
+  "gancho": "¿Cuánto *gana* el campeón en Melbourne?",
+  "tema_color": "ao",
+  "cta_accion": "Escríbenos CLASE por DM",
+  "fuente": "Tennis Australia / ESPN",
+  "media_id": "18084846428741967"
  }
 ]
