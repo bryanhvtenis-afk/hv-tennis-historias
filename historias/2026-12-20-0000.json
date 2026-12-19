@@ -1,0 +1,19 @@
+{
+ "tema": "wta",
+ "etiqueta": "Ranking WTA 2026",
+ "gancho": "*Rybakina* destrona a Sabalenka",
+ "titulo": "Rybakina cierra 2026 como número 1",
+ "dato": "#1",
+ "detalle": "La 17ª mujer en terminar un año en la cima",
+ "cta": "¿Quién manda en 2027?",
+ "cta_accion": "Comparte con tu dobles",
+ "fuente": "WTA / Tennis365",
+ "jugadores": [
+  {
+   "archivo": "assets/jugadores/elena-rybakina.jpg",
+   "credito": "Hameltion derivative work: Kacir · CC BY-SA 4.0 · Wikimedia",
+   "nombre": "Elena Rybakina",
+   "pais": "kz"
+  }
+ ]
+}

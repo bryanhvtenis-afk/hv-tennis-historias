@@ -1,0 +1,28 @@
+{
+ "tema": "atp",
+ "formato": "top",
+ "etiqueta": "Ranking ATP 2026",
+ "gancho": "El nuevo *rey* del tenis",
+ "titulo": "Así terminó el ranking ATP 2026",
+ "lista": [
+  {
+   "nombre": "Alexander Zverev",
+   "pais": "de",
+   "valor": "#1"
+  },
+  {
+   "nombre": "Jannik Sinner",
+   "pais": "it",
+   "valor": "#2"
+  },
+  {
+   "nombre": "Carlos Alcaraz",
+   "pais": "es",
+   "valor": "#3"
+  }
+ ],
+ "detalle": "Primera vez que Zverev cierra el año como #1",
+ "cta": "¿Quién será el #1 en 2027?",
+ "cta_accion": "Responde con tu favorito",
+ "fuente": "ATP Tour"
+}
