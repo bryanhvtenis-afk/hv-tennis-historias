@@ -31,7 +31,7 @@ export const ejemplo = {
 };
 
 // ---------- paletas por tema ----------
-const TEMAS = {
+export const TEMAS = {
   ao: { a: "#08204a", b: "#030b1c", sup: "#1868c4", borde: "#0e468c", acento: "#60c8ff" },
   rg: { a: "#5c2410", b: "#1a0803", sup: "#c46030", borde: "#96421e", acento: "#ffaa5c" },
   wim: { a: "#220e3a", b: "#06140c", sup: "#3a803e", borde: "#28602c", acento: "#c8a0ff" },
@@ -43,11 +43,11 @@ const TEMAS = {
   juvenil: { a: "#043232", b: "#020e10", sup: "#148c78", borde: "#0e6458", acento: "#78ffc8" },
   hv: { a: "#0e2812", b: "#050805", sup: "#28783c", borde: "#1c5a2c", acento: "#37de2b" },
 };
-const VERDE = "#37de2b";
-const BLANCO = "#f4f7f2";
+export const VERDE = "#37de2b";
+export const BLANCO = "#f4f7f2";
 
 // ---------- utilidades ----------
-const useFuentes = () => {
+export const useFuentes = () => {
   const [handle] = useState(() => delayRender("fuentes"));
   useEffect(() => {
     const anton = new FontFace("Anton", `url(${staticFile("fonts/Anton-Regular.ttf")})`);
@@ -136,7 +136,7 @@ const Cancha = ({ t, progreso }) => {
   );
 };
 
-const Pelota = ({ x, y, r, giro }) => (
+export const Pelota = ({ x, y, r, giro }) => (
   <svg width={r * 2 + 4} height={r * 2 + 4} style={{ position: "absolute", left: x - r, top: y - r, transform: `rotate(${giro}deg)` }}>
     <defs>
       <radialGradient id="g" cx="35%" cy="30%" r="75%">
@@ -151,11 +151,11 @@ const Pelota = ({ x, y, r, giro }) => (
   </svg>
 );
 
-const Fondo = ({ d, t }) => {
+export const Fondo = ({ d, t, inmediato = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const zoom = interpolate(frame, [0, 300], [1, 1.08]);
-  const prog = interpolate(frame, [0, 30], [0, 1], { extrapolateRight: "clamp" });
+  const prog = inmediato ? 1 : interpolate(frame, [0, 30], [0, 1], { extrapolateRight: "clamp" });
   const desliz = (frame * 1.2) % 92;
   const jug = d.jugadores || [];
   const grande = (d.dato || d.etiqueta || "").toUpperCase().split(" ")[0].slice(0, 6);
@@ -181,7 +181,7 @@ const Fondo = ({ d, t }) => {
         </AbsoluteFill>
       )}
       {jug.length === 2 && [0, 1].map((k) => {
-        const s = spring({ frame: frame - 4, fps, config: { damping: 16 } });
+        const s = inmediato ? 1 : spring({ frame: frame - 4, fps, config: { damping: 16 } });
         return (
           <div key={k} style={{ position: "absolute", top: 0, left: k * 540, width: 540, height: 1240, overflow: "hidden",
             transform: `translateX(${(1 - s) * (k ? 540 : -540)}px)` }}>
@@ -199,7 +199,7 @@ const Fondo = ({ d, t }) => {
   );
 };
 
-const Banderas = ({ codigos, inicio = 6 }) => {
+export const Banderas = ({ codigos, inicio = 6 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   if (!codigos || !codigos.length) return null;
@@ -222,7 +222,7 @@ const Banderas = ({ codigos, inicio = 6 }) => {
   );
 };
 
-const FichasJugadores = ({ jug, t }) => {
+export const FichasJugadores = ({ jug, t }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   if (!jug || !jug.length) return null;
@@ -272,7 +272,7 @@ const EscenaGancho = ({ d, t }) => {
   );
 };
 
-const Contador = ({ valor, inicio, dur = 26 }) => {
+export const Contador = ({ valor, inicio, dur = 26 }) => {
   // cuenta el primer número del dato (admite #, $, €, + y decimales); el resto lo deja igual
   const frame = useCurrentFrame();
   const m = /^([^\d]{0,4})(\d{1,7}(?:[.,]\d{1,3})?)(.*)$/.exec(valor || "");
@@ -287,7 +287,7 @@ const Contador = ({ valor, inicio, dur = 26 }) => {
 };
 
 // Barrido diagonal de color entre escenas
-const Barrido = ({ en, color }) => {
+export const Barrido = ({ en, color }) => {
   const frame = useCurrentFrame();
   const p = interpolate(frame, [en - 10, en, en + 10], [0, 1, 2], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   if (p <= 0 || p >= 2) return null;
@@ -301,7 +301,7 @@ const Barrido = ({ en, color }) => {
 };
 
 // Grano sutil para dar textura de póster
-const Grano = () => (
+export const Grano = () => (
   <svg width={1080} height={1920} style={{ position: "absolute", opacity: 0.07, mixBlendMode: "overlay" }}>
     <filter id="ruido"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" /></filter>
     <rect width="100%" height="100%" filter="url(#ruido)" />

@@ -1,15 +1,1 @@
-{
- "tema": "juvenil",
- "formato": "numero",
- "etiqueta": "Next Gen ATP Finals",
- "gancho": "De campeón *juvenil* a estrella Next Gen",
- "titulo": "Landaluce, campeón invicto",
- "dato": "5-0",
- "detalle": "Ganó el US Open juvenil 2022 y ahora la Next Gen",
- "cta": "¿Tu hijo sueña con el circuito?",
- "cta_accion": "Escríbenos JUVENIL por DM",
- "fuente": "ATP Tour",
- "banderas": [
-  "es"
- ]
-}
+{"tema": "juvenil", "etiqueta": "Next Gen ATP Finals", "fuente": "ATP Tour / Tennis TourTalk", "banderas": ["es"], "escenas": [{"tipo": "gancho", "texto": "De campeón *juvenil* a estrella del circuito"}, {"tipo": "texto", "texto": "En 2022 ganó el *US Open* juvenil"}, {"tipo": "dato", "valor": "5-0", "etiqueta": "Next Gen ATP Finals 2026", "texto": "Martín Landaluce, campeón sin perder"}, {"tipo": "texto", "texto": "Solo él y *Fonseca* tienen ambos títulos"}, {"tipo": "fin", "texto": "¿Tu hijo sueña con el *circuito*?", "accion": "Escríbenos JUVENIL por DM"}]}

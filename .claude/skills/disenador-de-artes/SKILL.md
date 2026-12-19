@@ -24,10 +24,21 @@ Referencias de diseño a imitar: las cuentas oficiales de @australianopen (movim
 - `"numero"`: la segunda escena es UN número gigante a pantalla completa que cuenta hacia arriba (ej. "A$4.15M", "263 KM/H", "#1"). Úsalo cuando la cifra es la noticia.
 - `"top"`: ranking de 2 a 5 filas que entran una por una, con `"lista": [{"nombre": "...", "pais": "it", "valor": "#1"}]`. Úsalo para tops, calendarios, comparaciones.
 
-## Estructura de cada historia (video de 10 s, 3 escenas)
-1. **Gancho (0-3 s)** → campo `gancho`. Máximo 8 palabras. Marca con `*asteriscos*` UNA palabra clave para resaltarla. Debe generar curiosidad, emoción o identificación. Nunca empieces con el dato frío.
-2. **Dato (3-7 s)** → `titulo` (máx. 7 palabras, cuenta la noticia), `dato` (máx. 8 caracteres, lo que hay que recordar: "5-7 FEB", "#216", "6-1 6-0") y `detalle` (máx. 45 caracteres, el contexto).
-3. **Llamado a la acción (7-10 s)** → `cta` (pregunta o frase que conecta la noticia con la vida del que mira, máx. 8 palabras) y `cta_accion` (instrucción concreta, máx. 28 caracteres).
+## Guion y edición (lo más importante)
+Cada historia es un guion de **4 a 7 escenas** en el campo `escenas`. El video dura lo que tarda leerlo (0,3 s por palabra), normalmente 12-20 s. Reglas de edición (basadas en datos de TikTok, YouTube, BBC y Netflix; ver remotion-shorts-skill, MIT):
+- **El gancho se ve completo desde el primer cuadro.** Es lo que decide si la persona sigue o pasa. Máximo 10 palabras, con UNA palabra clave entre `*asteriscos*`.
+- **El gancho promete y las escenas cumplen.** Nada de clickbait: lo que el gancho anuncia tiene que aparecer.
+- **Una idea por escena.** Si una frase necesita coma, probablemente son dos escenas.
+- **Arco narrativo**: gancho (tensión o sorpresa) → dato (el número) → contexto o contraste (por qué importa) → segundo dato o giro → cierre con UN llamado a la acción. Termina arriba, no con relleno.
+- **Números con su precisión real** y cada cifra de una fuente que puedas nombrar (va en `fuente`).
+- El sonido lo pone el editor: golpe en el gancho, barrido en cada corte, "pop" en las palabras resaltadas y tic mientras cuenta un número.
+
+Tipos de escena:
+- `{"tipo": "gancho", "texto": "¿Puede *Ecuador* ganarle a Australia?"}` (siempre la primera)
+- `{"tipo": "dato", "valor": "A$4.15M", "etiqueta": "Premio al campeón", "texto": "19 % más que en 2025"}` (el número cuenta hacia arriba)
+- `{"tipo": "texto", "texto": "Solo *17* mujeres lo lograron desde 1975"}` (contexto, contraste o giro)
+- `{"tipo": "item", "rank": 1, "titulo": "Jannik Sinner", "valor": "11.500 pts", "pais": "it"}` (para tops, una escena por puesto, del último al primero para crear expectativa)
+- `{"tipo": "fin", "texto": "¿Quién manda en *2027*?", "accion": "Comparte con tu dobles"}` (siempre la última)
 
 ## Fórmulas de gancho que funcionan
 - Pregunta con tensión: "¿Puede *Ecuador* ganarle a Australia?"
@@ -60,7 +71,7 @@ Nunca fotos de la academia, de Bryan, de alumnos, de medios o de redes sociales.
 - Alterna: noticia de Ecuador · circuito mundial · juveniles · tenis femenino (al menos 1 de cada 3).
 
 ## Control de calidad: apruebas solo si TODO es sí
-Mira los tres cuadros (`_gancho.jpg`, `_dato.jpg`, `_cta.jpg`) con Read.
+Mira todos los cuadros (`_e0.jpg` es el primer cuadro; `_e1.jpg`, `_e2.jpg`... uno por escena) con Read.
 1. ¿El gancho haría que TÚ te detuvieras? ¿Se entiende en 2 segundos?
 2. ¿El dato es correcto, verificado y útil para alguien en Ecuador?
 3. ¿El CTA tiene relación con la noticia y pide algo concreto?
@@ -72,15 +83,19 @@ Si algo es "no", corrige el JSON y vuelve a renderizar. Si tras 3 intentos sigue
 ## Ejemplo completo
 ```json
 {
-  "tema": "nacional",
-  "etiqueta": "Copa Davis 2027",
-  "gancho": "¿Puede *Ecuador* ganarle a Australia?",
-  "titulo": "Ecuador visita a Australia",
-  "dato": "5-7 FEB",
-  "detalle": "Qualifiers · 1ª ronda · en Australia",
-  "cta": "¿Te imaginas jugando por Ecuador?",
-  "cta_accion": "Escríbenos CLASE por DM",
-  "fuente": "El Comercio",
-  "banderas": ["ec", "au"]
+  "tema": "wta",
+  "etiqueta": "Ranking WTA 2026",
+  "fuente": "WTA / Tennis365",
+  "jugadores": [{"archivo": "assets/jugadores/elena-rybakina.jpg", "credito": "...", "nombre": "Elena Rybakina", "pais": "kz"}],
+  "escenas": [
+    {"tipo": "gancho", "texto": "*Rybakina* le quita el trono a Sabalenka"},
+    {"tipo": "dato", "valor": "#1", "etiqueta": "Ranking WTA final 2026", "texto": "Primera vez que cierra el año en la cima"},
+    {"tipo": "texto", "texto": "Solo *17* mujeres lo lograron desde 1975"},
+    {"tipo": "dato", "valor": "2", "etiqueta": "Grand Slams en 2026", "texto": "Australian Open y US Open"},
+    {"tipo": "fin", "texto": "¿Quién manda en *2027*?", "accion": "Comparte con tu dobles"}
+  ]
 }
 ```
+
+## Fotos de jugadores: solo si son parte de la noticia
+Pon la foto de un jugador SOLO si la noticia trata de él y lo que dices de él está confirmado. Nunca uses su foto para ilustrar algo que no le corresponde (por ejemplo, no pongas a un ecuatoriano en una historia de la qualy si no está confirmado que la juega).
