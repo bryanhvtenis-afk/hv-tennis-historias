@@ -134,7 +134,22 @@ const EFin = ({ e, t }) => {
 const ESCENAS = { gancho: EGancho, dato: EDato, item: EItem, texto: ETexto, fin: EFin };
 
 // ---------- sonido de edición ----------
-const Sonido = ({ plan, total }) => {
+// Tres variantes de música para que no suene siempre igual.
+const PISTAS = {
+  energia: { src: "musica.mp3", desde: 0 },
+  energia2: { src: "musica.mp3", desde: 9 },
+  tension: { src: "musica-2.mp3", desde: 0 },
+};
+const elegirPista = (d) => {
+  if (PISTAS[d.musica]) return PISTAS[d.musica];
+  const claves = Object.keys(PISTAS);
+  const txt = (d.etiqueta || "") + (d.tema || "");
+  let h = 0;
+  for (const c of txt) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  return PISTAS[claves[h % claves.length]];
+};
+
+const Sonido = ({ plan, total, d }) => {
   const cues = [];
   plan.forEach((e, i) => {
     if (i === 0) cues.push({ en: 0, f: "hit", v: 0.7, len: 21 });
@@ -142,10 +157,11 @@ const Sonido = ({ plan, total }) => {
     if ((e.tipo === "gancho" || e.tipo === "texto" || e.tipo === "fin") && /\*/.test(e.texto || "")) cues.push({ en: e.desde + 6, f: "pop", v: 0.5, len: 5 });
     if (e.tipo === "dato" && /\d/.test(e.valor || "")) cues.push({ en: e.desde + 2, f: "tick", v: 0.4, len: 21 });
   });
+  const pista = elegirPista(d);
   const musica = (f) => interpolate(f, [0, 8, total - 30, total], [0, 0.32, 0.32, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <>
-      <Audio src={staticFile("musica.mp3")} volume={musica} />
+      <Audio src={staticFile(pista.src)} trimBefore={pista.desde * 30} volume={musica} />
       {cues.map((c, i) => (
         <Sequence key={i} from={c.en} durationInFrames={c.len}>
           <Audio src={staticFile(`sfx/${c.f}.wav`)} volume={c.v} />
@@ -169,7 +185,7 @@ export const Guion = (d) => {
   const py = 560 - 260 * Math.sin(Math.min(1, frame / (g - 10)) * Math.PI);
   return (
     <AbsoluteFill style={{ backgroundColor: t.b }}>
-      <Sonido plan={plan} total={total} />
+      <Sonido plan={plan} total={total} d={d} />
       <Fondo d={d} t={t} inmediato />
       <Banderas codigos={jug.length ? [] : d.banderas} inicio={-20} />
       <FichasJugadores jug={jug} t={t} />

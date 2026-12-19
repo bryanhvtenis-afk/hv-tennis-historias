@@ -25,6 +25,12 @@ Referencias de diseño a imitar: las cuentas oficiales de @australianopen (movim
 - `"top"`: ranking de 2 a 5 filas que entran una por una, con `"lista": [{"nombre": "...", "pais": "it", "valor": "#1"}]`. Úsalo para tops, calendarios, comparaciones.
 
 ## Guion y edición (lo más importante)
+Fórmula de cada historia: **HOOK → VALOR → RITMO → CIERRE**.
+- **Hook** (escena 1): detiene el dedo en el primer cuadro. Número sorprendente, pregunta que el público ya se hace o contraste. Si tú no te detendrías, reescríbelo.
+- **Valor** (escenas del medio): lo que la persona se lleva. Un dato que no sabía, por qué importa, qué significa para un jugador o un juvenil en Ecuador. Si quitas una escena y no se pierde nada, sobraba.
+- **Ritmo**: cortes cada 2 a 3 segundos, alterna tipos de escena (texto → dato → texto → item), nunca dos escenas iguales seguidas, y elige la música (`"musica": "energia"`, `"energia2"` o `"tension"`) según la emoción: tensión para duelos, rankings y polémicas; energía para récords, premios y celebraciones. No repitas la misma pista que la historia anterior (revisa `publicados.json`).
+- **Cierre** (última escena): UN llamado a la acción ligado a la noticia, o una frase que conecte con el gancho para que quieran verla de nuevo.
+
 Cada historia es un guion de **4 a 7 escenas** en el campo `escenas`. El video dura lo que tarda leerlo (0,3 s por palabra), normalmente 12-20 s. Reglas de edición (basadas en datos de TikTok, YouTube, BBC y Netflix; ver remotion-shorts-skill, MIT):
 - **El gancho se ve completo desde el primer cuadro.** Es lo que decide si la persona sigue o pasa. Máximo 10 palabras, con UNA palabra clave entre `*asteriscos*`.
 - **El gancho promete y las escenas cumplen.** Nada de clickbait: lo que el gancho anuncia tiene que aparecer.
