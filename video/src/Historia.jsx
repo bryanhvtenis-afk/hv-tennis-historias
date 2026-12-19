@@ -24,8 +24,10 @@ export const ejemplo = {
   cta: "¿Te imaginas jugando por Ecuador?",
   cta_accion: "Escríbenos CLASE por DM",
   fuente: "El Comercio",
-  banderas: ["ec", "au"],
+  formato: "noticia",
+  banderas: [],
   jugadores: [],
+  lista: [],
 };
 
 // ---------- paletas por tema ----------
@@ -187,6 +189,10 @@ const Fondo = ({ d, t }) => {
           </div>
         );
       })}
+      {jug.length > 0 && (
+        <AbsoluteFill style={{ height: 1240, background: `linear-gradient(160deg, ${t.sup} 0%, ${t.a} 100%)`,
+          mixBlendMode: "color", opacity: 0.32 }} />
+      )}
       {/* degradado hacia abajo para el texto */}
       <AbsoluteFill style={{ background: `linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,0) 14%, rgba(0,0,0,0) 42%, ${t.b} 68%)` }} />
     </AbsoluteFill>
@@ -266,15 +272,109 @@ const EscenaGancho = ({ d, t }) => {
   );
 };
 
-const Contador = ({ valor, inicio }) => {
-  // si el dato empieza con número o con #, lo hace contar; si no, lo escribe tal cual
+const Contador = ({ valor, inicio, dur = 26 }) => {
+  // cuenta el primer número del dato (admite #, $, €, + y decimales); el resto lo deja igual
   const frame = useCurrentFrame();
-  const m = /^(#?)(\d{1,6})(.*)$/.exec(valor || "");
+  const m = /^([^\d]{0,4})(\d{1,7}(?:[.,]\d{1,3})?)(.*)$/.exec(valor || "");
   if (!m) return <>{valor}</>;
-  const n = parseInt(m[2], 10);
-  const p = interpolate(frame, [inicio, inicio + 24], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const sep = m[2].includes(",") ? "," : ".";
+  const dec = m[2].includes(sep) ? m[2].split(sep)[1].length : 0;
+  const n = parseFloat(m[2].replace(",", "."));
+  const p = interpolate(frame, [inicio, inicio + dur], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const facil = 1 - Math.pow(1 - p, 3);
-  return <>{m[1]}{Math.round(n * facil)}{m[3]}</>;
+  const v = (n * facil).toFixed(dec).replace(".", sep);
+  return <>{m[1]}{v}{m[3]}</>;
+};
+
+// Barrido diagonal de color entre escenas
+const Barrido = ({ en, color }) => {
+  const frame = useCurrentFrame();
+  const p = interpolate(frame, [en - 10, en, en + 10], [0, 1, 2], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  if (p <= 0 || p >= 2) return null;
+  const x = interpolate(p, [0, 2], [-1700, 1700]);
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <div style={{ position: "absolute", top: -400, left: x, width: 900, height: 2800, background: color,
+        transform: "rotate(18deg)", boxShadow: `0 0 0 60px ${color}55` }} />
+    </AbsoluteFill>
+  );
+};
+
+// Grano sutil para dar textura de póster
+const Grano = () => (
+  <svg width={1080} height={1920} style={{ position: "absolute", opacity: 0.07, mixBlendMode: "overlay" }}>
+    <filter id="ruido"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" /></filter>
+    <rect width="100%" height="100%" filter="url(#ruido)" />
+  </svg>
+);
+
+const EscenaNumero = ({ d, t }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const s1 = spring({ frame, fps, config: { damping: 14 } });
+  const s2 = spring({ frame: frame - 6, fps, config: { damping: 9 } });
+  const s3 = spring({ frame: frame - 30, fps, config: { damping: 14 } });
+  const salida = interpolate(frame, [108, 120], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const largo = (d.dato || "").length;
+  const tam = largo <= 4 ? 380 : largo <= 6 ? 300 : 230;
+  return (
+    <AbsoluteFill style={{ opacity: 1 - salida }}>
+      <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 52%, ${t.acento}33 0%, ${t.b}ee 55%)` }} />
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center", flexDirection: "column", padding: "0 70px" }}>
+        <div style={{ fontFamily: "Anton", fontSize: 76, color: BLANCO, textTransform: "uppercase", textAlign: "center",
+          opacity: s1, transform: `translateY(${(1 - s1) * 30}px)` }}>{d.titulo}</div>
+        <div style={{ fontFamily: "Anton", fontSize: tam, lineHeight: 1, color: t.acento, marginTop: 10,
+          transform: `scale(${0.4 + 0.6 * s2})`, textShadow: `0 0 90px ${t.acento}88` }}>
+          <Contador valor={(d.dato || "").toUpperCase()} inicio={6} dur={34} />
+        </div>
+        <div style={{ fontFamily: "Archivo", fontWeight: 700, fontSize: 44, color: BLANCO, textAlign: "center", marginTop: 18,
+          opacity: s3, transform: `translateY(${(1 - s3) * 20}px)` }}>{d.detalle}</div>
+      </AbsoluteFill>
+      <div style={{ position: "absolute", right: 84, bottom: 300, fontFamily: "Archivo", fontSize: 24, color: "#aab3a8" }}>
+        Fuente: {d.fuente}
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+const EscenaTop = ({ d, t }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const lista = (d.lista || []).slice(0, 5);
+  const s0 = spring({ frame, fps, config: { damping: 14 } });
+  const salida = interpolate(frame, [108, 120], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  return (
+    <AbsoluteFill style={{ opacity: 1 - salida }}>
+      <AbsoluteFill style={{ background: `${t.b}e6` }} />
+      <div style={{ position: "absolute", left: 84, right: 84, top: 380 }}>
+        <div style={{ fontFamily: "Anton", fontSize: 96, lineHeight: 1.02, color: BLANCO, textTransform: "uppercase",
+          opacity: s0, transform: `translateY(${(1 - s0) * 30}px)` }}>{d.titulo}</div>
+        <div style={{ height: 40 }} />
+        {lista.map((it, i) => {
+          const s = spring({ frame: frame - 10 - i * 9, fps, config: { damping: 13 } });
+          return (
+            <div key={i} style={{ display: "flex", alignItems: "center", gap: 24, marginBottom: 22, padding: "18px 26px",
+              borderRadius: 24, background: i === 0 ? `${t.acento}33` : "rgba(255,255,255,.07)",
+              border: `2px solid ${i === 0 ? t.acento : "rgba(255,255,255,.12)"}`,
+              opacity: s, transform: `translateX(${(1 - s) * -120}px)` }}>
+              <span style={{ fontFamily: "Anton", fontSize: 64, color: t.acento, width: 60 }}>{i + 1}</span>
+              {it.pais && <Img src={staticFile(`banderas/${it.pais}.png`)} style={{ height: 44, borderRadius: 4 }} />}
+              <span style={{ fontFamily: "Archivo", fontWeight: 800, fontSize: 42, color: BLANCO, flex: 1,
+                textTransform: "uppercase", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{it.nombre}</span>
+              <span style={{ fontFamily: "Anton", fontSize: 58, color: BLANCO }}>{it.valor}</span>
+            </div>
+          );
+        })}
+        {d.detalle && (
+          <div style={{ fontFamily: "Archivo", fontWeight: 600, fontSize: 36, color: "#cfd6cc", marginTop: 10,
+            opacity: spring({ frame: frame - 60, fps }) }}>{d.detalle}</div>
+        )}
+      </div>
+      <div style={{ position: "absolute", right: 84, bottom: 300, fontFamily: "Archivo", fontSize: 24, color: "#aab3a8" }}>
+        Fuente: {d.fuente}
+      </div>
+    </AbsoluteFill>
+  );
 };
 
 const EscenaDato = ({ d, t }) => {
@@ -353,8 +453,15 @@ export const Historia = (d) => {
       <Img src={staticFile("logo.jpg")} style={{ position: "absolute", left: 76, top: 214, width: 120, height: 120, borderRadius: 14 }} />
       <div style={{ position: "absolute", left: 0, top: 0, width: 12, height: 1920, background: VERDE }} />
       <Sequence from={0} durationInFrames={90}><EscenaGancho d={d} t={t} /></Sequence>
-      <Sequence from={90} durationInFrames={120}><EscenaDato d={d} t={t} /></Sequence>
+      <Sequence from={90} durationInFrames={120}>
+        {d.formato === "numero" ? <EscenaNumero d={d} t={t} />
+          : d.formato === "top" ? <EscenaTop d={d} t={t} />
+          : <EscenaDato d={d} t={t} />}
+      </Sequence>
       <Sequence from={210} durationInFrames={90}><EscenaCTA d={d} t={t} /></Sequence>
+      <Barrido en={90} color={t.acento} />
+      <Barrido en={210} color={VERDE} />
+      <Grano />
     </AbsoluteFill>
   );
 };

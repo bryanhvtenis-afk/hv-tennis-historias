@@ -24,7 +24,7 @@ copiar("fonts/Anton-Regular.ttf", "fonts/Anton-Regular.ttf");
 copiar("fonts/Archivo.ttf", "fonts/Archivo.ttf");
 copiar("assets/logo.jpg", "logo.jpg");
 copiar("assets/musica.mp3", "musica.mp3");
-const paises = new Set([...(d.banderas || []), ...(d.jugadores || []).map((j) => j.pais).filter(Boolean)]);
+const paises = new Set([...(d.banderas || []), ...[...(d.jugadores || []), ...(d.lista || [])].map((j) => j.pais).filter(Boolean)]);
 for (const p of paises) copiar(`assets/banderas/${p}.png`, `banderas/${p}.png`);
 for (const j of d.jugadores || []) copiar(j.archivo, j.archivo);
 
