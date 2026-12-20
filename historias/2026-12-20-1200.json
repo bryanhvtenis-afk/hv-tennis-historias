@@ -1,0 +1,15 @@
+{
+ "tema": "wta",
+ "etiqueta": "Premios WTA 2026",
+ "fuente": "WTA / Yahoo Sports / Tennis Uptodate",
+ "musica": "energia2",
+ "escenas": [
+  {"tipo": "gancho", "texto": "¿Cuánto ganó la *número 1* en 2026?"},
+  {"tipo": "dato", "valor": "US$11,1M", "etiqueta": "Premios de Rybakina en 2026", "texto": "Líder del año en el circuito WTA"},
+  {"tipo": "item", "rank": 3, "titulo": "Aryna Sabalenka", "valor": "US$8,59M", "pais": "by"},
+  {"tipo": "item", "rank": 2, "titulo": "Mirra Andreeva", "valor": "US$10,52M", "pais": "ru"},
+  {"tipo": "item", "rank": 1, "titulo": "Elena Rybakina", "valor": "US$11,13M", "pais": "kz"},
+  {"tipo": "texto", "texto": "Andreeva ganó *US$3,37M* solo en las WTA Finals"},
+  {"tipo": "fin", "texto": "¿Tu hija sueña con *vivir* del tenis?", "accion": "Escríbenos JUVENIL por DM"}
+ ]
+}
