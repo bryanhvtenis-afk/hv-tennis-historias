@@ -1,0 +1,17 @@
+{
+ "tema": "wta",
+ "formato": "top",
+ "etiqueta": "Brisbane International 2027",
+ "gancho": "Las *3* mejores del mundo abren 2027 juntas",
+ "titulo": "Brisbane 2027: el cuadro soñado",
+ "lista": [
+  {"nombre": "Elena Rybakina", "pais": "kz", "valor": "#1"},
+  {"nombre": "Mirra Andreeva", "pais": "ru", "valor": "#2"},
+  {"nombre": "Aryna Sabalenka", "pais": "by", "valor": "#3"}
+ ],
+ "detalle": "Del 3 al 10 de enero. Sabalenka busca su tercer título seguido en Brisbane",
+ "cta": "¿Quién levanta el trofeo en Brisbane?",
+ "cta_accion": "Síguenos para no perdértelo",
+ "musica": "tension",
+ "fuente": "WTA / Tennis365 / Tennis Up To Date"
+}
