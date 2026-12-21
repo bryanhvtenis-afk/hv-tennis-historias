@@ -10,7 +10,7 @@
  "escenas": [
   {"tipo": "gancho", "texto": "*Sinner* y *Alcaraz* terminaron 2026 empatados"},
   {"tipo": "dato", "valor": "6", "etiqueta": "Títulos ATP cada uno en 2026", "texto": "Los más ganadores de la temporada"},
-  {"tipo": "texto", "texto": "Ambos pararon meses por *lesiones*"},
+  {"tipo": "texto", "texto": "Sinner cerró su año en *Wimbledon* por una lesión de rodilla"},
   {"tipo": "texto", "texto": "Y Zverev cerró *número 1* con solo 2 títulos"},
   {"tipo": "fin", "texto": "¿Quién gana más en *2027*?", "accion": "Comparte con tu dobles"}
  ]
