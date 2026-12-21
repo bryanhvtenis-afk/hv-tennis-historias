@@ -1,0 +1,17 @@
+{
+ "tema": "atp",
+ "etiqueta": "ATP 2026 · Títulos de la temporada",
+ "fuente": "ATP Tour (By the Numbers, 23 nov) / Tennis365",
+ "musica": "tension",
+ "jugadores": [
+  {"archivo": "assets/jugadores/jannik-sinner.jpg", "credito": "The White House derivative work: Kacir · Public domain · Wikimedia", "nombre": "Jannik Sinner", "pais": "it"},
+  {"archivo": "assets/jugadores/carlos-alcaraz.jpg", "credito": "Like tears in rain derivative work: Kaci · CC BY-SA 4.0 · Wikimedia", "nombre": "Carlos Alcaraz", "pais": "es"}
+ ],
+ "escenas": [
+  {"tipo": "gancho", "texto": "*Sinner* y *Alcaraz* terminaron 2026 empatados"},
+  {"tipo": "dato", "valor": "6", "etiqueta": "Títulos ATP cada uno en 2026", "texto": "Los más ganadores de la temporada"},
+  {"tipo": "texto", "texto": "Ambos pararon meses por *lesiones*"},
+  {"tipo": "texto", "texto": "Y Zverev cerró *número 1* con solo 2 títulos"},
+  {"tipo": "fin", "texto": "¿Quién gana más en *2027*?", "accion": "Comparte con tu dobles"}
+ ]
+}
