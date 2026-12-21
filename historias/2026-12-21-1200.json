@@ -1,0 +1,16 @@
+{
+ "tema": "atp",
+ "etiqueta": "Adelaide International · 11 al 16 de enero",
+ "fuente": "Tennis Australia / Yahoo Sports / Tennis365",
+ "musica": "energia",
+ "jugadores": [
+  {"archivo": "assets/jugadores/novak-djokovic.jpg", "credito": "Andymiah · CC BY-SA 4.0 · Wikimedia", "nombre": "Novak Djokovic", "pais": "rs"}
+ ],
+ "escenas": [
+  {"tipo": "gancho", "texto": "*Djokovic* ya tiene su primera parada de 2027"},
+  {"tipo": "dato", "valor": "11 ENE", "etiqueta": "Adelaide International 2027", "texto": "Del 11 al 16 de enero, antes del Australian Open"},
+  {"tipo": "texto", "texto": "Será el cabeza de serie *número 1* del cuadro"},
+  {"tipo": "texto", "texto": "No juega ahí desde *2023*, cuando salió campeón"},
+  {"tipo": "fin", "texto": "¿Llega con ventaja a *Melbourne*?", "accion": "Responde con tu favorito"}
+ ]
+}
