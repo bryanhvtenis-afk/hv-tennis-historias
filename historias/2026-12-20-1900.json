@@ -1,0 +1,14 @@
+{
+ "tema": "juvenil",
+ "etiqueta": "Orange Bowl 2026",
+ "fuente": "World Tennis Magazine / Tennis TourTalk / USTA Florida",
+ "musica": "energia",
+ "banderas": ["si", "jp"],
+ "escenas": [
+  {"tipo": "gancho", "texto": "Dos *juveniles* ganaron el Orange Bowl 2026"},
+  {"tipo": "dato", "valor": "17 AÑOS", "etiqueta": "Svit Suljic, campeón 18s", "texto": "Ganó 7-5, 7-5 como cabeza de serie 8"},
+  {"tipo": "dato", "valor": "16 AÑOS", "etiqueta": "Ran Wakana, campeona 18s", "texto": "Venció 6-4, 1-6, 6-1 a Anita Tu"},
+  {"tipo": "texto", "texto": "Wakana era la *15* de la siembra y ganó su primer J500"},
+  {"tipo": "fin", "texto": "¿Tu hijo sueña con el *ITF*?", "accion": "Escríbenos CLASE por DM"}
+ ]
+}
