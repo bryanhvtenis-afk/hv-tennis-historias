@@ -1,0 +1,16 @@
+{
+ "tema": "wta",
+ "etiqueta": "WTA 2026 · La temporada en números",
+ "fuente": "WTA (2026 stats wrap) / Roland-Garros oficial / Tennismajors",
+ "musica": "energia2",
+ "jugadores": [
+  {"archivo": "assets/jugadores/mirra-andreeva.jpg", "credito": "si.robi · CC BY-SA 2.0 · Wikimedia", "nombre": "Mirra Andreeva", "pais": "ru"}
+ ],
+ "escenas": [
+  {"tipo": "gancho", "texto": "*40* campeonas distintas en un solo año"},
+  {"tipo": "dato", "valor": "54", "etiqueta": "Torneos WTA en 2026", "texto": "En 26 países y territorios"},
+  {"tipo": "texto", "texto": "Una *qualy* número 114 llegó a la final de Roland Garros"},
+  {"tipo": "texto", "texto": "Maja Chwalińska fue la primera clasificada de la *historia* en lograrlo"},
+  {"tipo": "fin", "texto": "En el tenis, cualquiera puede *llegar*", "accion": "Escríbenos JUVENIL por DM"}
+ ]
+}
