@@ -1,0 +1,47 @@
+{
+ "tema": "atp",
+ "etiqueta": "ATP 2026 · Porcentaje de victorias",
+ "fuente": "ATP Tour (Infosys ATP Win/Loss Index, 14 dic 2026)",
+ "musica": "tension",
+ "jugadores": [
+  {
+   "archivo": "assets/jugadores/jannik-sinner.jpg",
+   "nombre": "Jannik Sinner",
+   "pais": "it",
+   "credito": "The White House derivative work: Kacir · Public domain · Wikimedia"
+  },
+  {
+   "archivo": "assets/jugadores/carlos-alcaraz.jpg",
+   "nombre": "Carlos Alcaraz",
+   "pais": "es",
+   "credito": "Like tears in rain derivative work: Kaci · CC BY-SA 4.0 · Wikimedia"
+  }
+ ],
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "Solo *dos* hombres pasaron el 90 % en 2026"
+  },
+  {
+   "tipo": "dato",
+   "valor": "93.6%",
+   "etiqueta": "Victorias de Sinner en 2026",
+   "texto": "44 triunfos y solo 3 derrotas"
+  },
+  {
+   "tipo": "dato",
+   "valor": "90.7%",
+   "etiqueta": "Victorias de Alcaraz en 2026",
+   "texto": "49 triunfos y 5 derrotas"
+  },
+  {
+   "tipo": "texto",
+   "texto": "Nadie más del circuito *llegó* a esa marca"
+  },
+  {
+   "tipo": "fin",
+   "texto": "¿Quién *cierra* 2027 arriba?",
+   "accion": "Responde con tu favorito"
+  }
+ ]
+}
