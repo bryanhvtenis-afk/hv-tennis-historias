@@ -186,5 +186,16 @@
   "cta_accion": "Responde con tu favorito",
   "fuente": "Tennis Majors / Tennis Temple / Tennis Up To Date",
   "media_id": "18033154772875313"
+ },
+ {
+  "fecha": "2026-12-22",
+  "tema": "Sinner 93.6% (44-3) y Alcaraz 90.7% (49-5): únicos sobre 90% de victorias en 2026",
+  "titulo": "Solo dos hombres pasaron el 90 %",
+  "gancho": "Solo *dos* hombres pasaron el 90 % en 2026",
+  "tema_color": "atp",
+  "musica": "tension",
+  "cta_accion": "Comparte con tu dobles",
+  "fuente": "ATP Tour (Infosys ATP Win/Loss Index, 14 dic 2026)",
+  "media_id": "18504101710110981"
  }
 ]
