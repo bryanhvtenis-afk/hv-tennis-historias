@@ -1,0 +1,14 @@
+{
+ "tema": "atp",
+ "etiqueta": "Adiós a Wawrinka · Ginebra",
+ "fuente": "Tennis Majors / Tennis Temple / Tennis Up To Date",
+ "musica": "energia",
+ "banderas": ["ch"],
+ "escenas": [
+  {"tipo": "gancho", "texto": "*Wawrinka* se despidió ganando"},
+  {"tipo": "dato", "valor": "24", "etiqueta": "Años de carrera profesional", "texto": "Cerró en Ginebra, su tierra"},
+  {"tipo": "texto", "texto": "Ganó el *singles* a Monfils por 6-4"},
+  {"tipo": "texto", "texto": "Y el *dobles* junto a Federer: 6-3, 6-2"},
+  {"tipo": "fin", "texto": "¿Cuál fue tu mejor *revés*?", "accion": "Responde con tu favorito"}
+ ]
+}
