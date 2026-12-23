@@ -1,0 +1,13 @@
+{
+ "tema": "wta",
+ "etiqueta": "WTA · Récord 2026",
+ "fuente": "WTA (comunicado 18 dic 2026) / Tennis Tour Talk / Surprise Sports",
+ "musica": "energia2",
+ "escenas": [
+  {"tipo": "gancho", "texto": "El tenis femenino rompió *todos* los récords"},
+  {"tipo": "dato", "valor": "$283M", "etiqueta": "Premios WTA en 2026", "texto": "14 % más que los $249M de 2025"},
+  {"tipo": "dato", "valor": "4.6M", "etiqueta": "Espectadores en 2026", "texto": "12 % más que el año anterior"},
+  {"tipo": "texto", "texto": "En 2027 Roma pagará *igual* a mujeres y hombres"},
+  {"tipo": "fin", "texto": "El tenis femenino *crece*. ¿Y tú?", "accion": "Escríbenos CLASE por DM"}
+ ]
+}
