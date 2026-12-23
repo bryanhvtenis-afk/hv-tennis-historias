@@ -3,7 +3,6 @@
  "etiqueta": "Australian Open 2027 · Opening Week",
  "fuente": "Olympics.com / Tennis365 / Tennis Up To Date / Time Out Melbourne",
  "musica": "tension",
- "banderas": ["es", "no", "kz", "ph"],
  "escenas": [
   {"tipo": "gancho", "texto": "*Alcaraz* ya tiene rival en Melbourne"},
   {"tipo": "dato", "valor": "12 ENE", "etiqueta": "Opening Week · Melbourne Park", "texto": "Alcaraz contra Casper Ruud"},
