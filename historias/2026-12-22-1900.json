@@ -1,0 +1,14 @@
+{
+ "tema": "nacional",
+ "etiqueta": "Copa Davis 2027 · Ecuador",
+ "fuente": "Copa Davis / Tennis Australia / Tennis Tour Talk / Primicias",
+ "musica": "energia2",
+ "banderas": ["ec", "au"],
+ "escenas": [
+  {"tipo": "gancho", "texto": "¿Revancha? *Ecuador* vuelve a ver a Australia"},
+  {"tipo": "dato", "valor": "3-1", "etiqueta": "Ecuador ganó en Quito en 2026", "texto": "Australia bajó al Grupo Mundial I"},
+  {"tipo": "texto", "texto": "Ahora el sorteo los junta *otra vez*"},
+  {"tipo": "dato", "valor": "5-7 FEB", "etiqueta": "Copa Davis 2027 · Qualifiers", "texto": "Esta vez Ecuador juega en Australia"},
+  {"tipo": "fin", "texto": "¿Ecuador *repite* la hazaña?", "accion": "Síguenos para no perdértelo"}
+ ]
+}
