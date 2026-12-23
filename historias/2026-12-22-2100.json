@@ -1,0 +1,15 @@
+{
+ "tema": "wta",
+ "etiqueta": "United Cup 2027 · Sorteo",
+ "fuente": "WTA (United Cup draw) / Yahoo News Australia / Yardbarker / Crush and Rush News",
+ "musica": "energia",
+ "banderas": ["us", "hr", "kz"],
+ "escenas": [
+  {"tipo": "gancho", "texto": "El *2027* arranca con la United Cup"},
+  {"tipo": "dato", "valor": "18", "etiqueta": "Equipos en la United Cup 2027", "texto": "Seis grupos, Perth y Sydney"},
+  {"tipo": "texto", "texto": "*Coco Gauff* encabeza el cuadro del torneo"},
+  {"tipo": "texto", "texto": "Su grupo: *EE. UU.*, Croacia y Kazajistán"},
+  {"tipo": "dato", "valor": "1-10 ENE", "etiqueta": "United Cup 2027", "texto": "Mixto: hombres y mujeres por país"},
+  {"tipo": "fin", "texto": "¿Qué *país* gana la copa?", "accion": "Responde con tu favorito"}
+ ]
+}
