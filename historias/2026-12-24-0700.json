@@ -1,0 +1,16 @@
+{
+ "tema": "atp",
+ "etiqueta": "ATP 2026 · Estadísticas",
+ "fuente": "ATP (datos de la temporada 2026) / Yahoo Sports / Tennishead / Archysport",
+ "musica": "tension",
+ "jugadores": [
+  {"archivo": "assets/jugadores/novak-djokovic.jpg", "credito": "Andymiah · CC BY-SA 4.0 · Wikimedia", "nombre": "Novak Djokovic", "pais": "rs"}
+ ],
+ "escenas": [
+  {"tipo": "gancho", "texto": "*Djokovic* cerró 12.º y aun así manda"},
+  {"tipo": "dato", "valor": "72.5 %", "etiqueta": "Break points salvados en 2026", "texto": "El mejor de todo el top 50 de la ATP"},
+  {"tipo": "texto", "texto": "Alcaraz salvó el *66.4 %*"},
+  {"tipo": "texto", "texto": "Y Djokovic terminó el año *12* del mundo, su primer cierre fuera del top 10 desde 2017"},
+  {"tipo": "fin", "texto": "El punto clave se *entrena*", "accion": "Escríbenos CLASE por DM"}
+ ]
+}
