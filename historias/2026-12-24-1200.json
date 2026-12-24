@@ -1,0 +1,13 @@
+{
+ "tema": "atp",
+ "etiqueta": "ATP 2026 · Premios",
+ "fuente": "Tennis365 / Yahoo Sports / Tennis Up To Date (premios acumulados ATP 2026)",
+ "musica": "energia2",
+ "escenas": [
+  {"tipo": "gancho", "texto": "*Zverev* ganó más que Alcaraz y Sinner"},
+  {"tipo": "dato", "valor": "US$18M+", "etiqueta": "Premios de Zverev en 2026", "texto": "Líder del año en dinero ganado"},
+  {"tipo": "texto", "texto": "Alcaraz sumó cerca de *US$12,5M* aun perdiendo 4 meses y medio por lesión"},
+  {"tipo": "texto", "texto": "Detrás de cada millón hay *miles* de horas de cancha"},
+  {"tipo": "fin", "texto": "¿Listo para tu *primer* torneo?", "accion": "Escríbenos CLASE por DM"}
+ ]
+}
