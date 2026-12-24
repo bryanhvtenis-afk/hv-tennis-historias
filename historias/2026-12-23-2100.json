@@ -1,0 +1,14 @@
+{
+ "tema": "wta",
+ "etiqueta": "Premios WTA 2026",
+ "fuente": "WTA (comunicado 14 dic 2026) / Flashscore / Tennis Up To Date / Cyprus Mail",
+ "musica": "energia",
+ "escenas": [
+  {"tipo": "gancho", "texto": "Las *4* grandes sorpresas de la WTA 2026"},
+  {"tipo": "dato", "valor": "+70 %", "etiqueta": "Votos de la prensa para Rybakina", "texto": "Jugadora del Año por primera vez"},
+  {"tipo": "texto", "texto": "*Chwalinska* llegó a la final de Roland Garros y ganó su primer título en Wuhan"},
+  {"tipo": "texto", "texto": "*Kostyuk* ganó su primer WTA 1000 en Madrid y entró al top 10"},
+  {"tipo": "texto", "texto": "*Zheng Qinwen* volvió tras su lesión de codo y fue elegida Regreso del Año"},
+  {"tipo": "fin", "texto": "¿Quién dará la sorpresa en *2027*?", "accion": "Comparte con tu dobles"}
+ ]
+}
