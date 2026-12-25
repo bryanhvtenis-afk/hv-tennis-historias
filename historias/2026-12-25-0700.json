@@ -1,0 +1,16 @@
+{
+ "tema": "atp",
+ "etiqueta": "Six Kings Slam · Riad",
+ "fuente": "Punto de Break / Tennis365 / Tennis Up To Date / Al Jazeera (cirugía de rodilla de Sinner, 25-29 nov 2026)",
+ "musica": "tension",
+ "jugadores": [
+  {"archivo": "assets/jugadores/jannik-sinner.jpg", "credito": "The White House derivative work: Kacir · Public domain · Wikimedia", "nombre": "Jannik Sinner", "pais": "it"}
+ ],
+ "escenas": [
+  {"tipo": "gancho", "texto": "*Sinner* no estará en el Six Kings Slam"},
+  {"tipo": "texto", "texto": "Una cirugía de *rodilla* lo dejó fuera"},
+  {"tipo": "dato", "valor": "2", "etiqueta": "Títulos seguidos en Riad", "texto": "Sinner ganó el torneo en 2024 y 2025"},
+  {"tipo": "texto", "texto": "*Medvedev* ocupa su lugar del 27 al 30 de diciembre"},
+  {"tipo": "fin", "texto": "¿Quién se lleva *Riad*?", "accion": "Responde con tu favorito"}
+ ]
+}
