@@ -3,14 +3,29 @@
  "etiqueta": "Australian Open 2027 · Lista femenina",
  "fuente": "WTA (lista de inscritas AO 2027) / Tennis365 / TennisNerd / EssentiallySports (listas publicadas el 8 dic 2026)",
  "musica": "energia",
- "jugadores": [
-  {"archivo": "assets/jugadores/madison-keys.jpg", "credito": "Hameltion · CC BY-SA 4.0 · Wikimedia", "nombre": "Madison Keys", "pais": "us"}
- ],
  "escenas": [
-  {"tipo": "gancho", "texto": "*Keys* no aparece en la lista de Melbourne"},
-  {"tipo": "dato", "valor": "1", "etiqueta": "Única top 20 fuera de la lista", "texto": "Madison Keys, campeona del Australian Open 2025"},
-  {"tipo": "texto", "texto": "La lista inicial reúne a *107* jugadoras"},
-  {"tipo": "texto", "texto": "Las *wildcards* y la qualy completan las 21 plazas restantes"},
-  {"tipo": "fin", "texto": "¿Quién *gana* en Melbourne?", "accion": "Síguenos para no perdértelo"}
+  {
+   "tipo": "gancho",
+   "texto": "*Keys* no aparece en la lista de Melbourne"
+  },
+  {
+   "tipo": "dato",
+   "valor": "1",
+   "etiqueta": "Única top 20 fuera de la lista",
+   "texto": "Madison Keys, campeona del Australian Open 2025"
+  },
+  {
+   "tipo": "texto",
+   "texto": "La lista inicial reúne a *107* jugadoras"
+  },
+  {
+   "tipo": "texto",
+   "texto": "Las *wildcards* y la qualy completan las 21 plazas restantes"
+  },
+  {
+   "tipo": "fin",
+   "texto": "¿Quién *gana* en Melbourne?",
+   "accion": "Síguenos para no perdértelo"
+  }
  ]
 }
