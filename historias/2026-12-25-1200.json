@@ -1,0 +1,13 @@
+{
+ "tema": "ao",
+ "etiqueta": "Australian Open 2027",
+ "fuente": "Australian Open / Melbourne Park / LTA (fechas); Tennis Australia vía ATP Tour y ESPN (premios 2026)",
+ "musica": "energia",
+ "escenas": [
+  {"tipo": "gancho", "texto": "Faltan *23* días para Melbourne"},
+  {"tipo": "dato", "valor": "A$4.15M", "etiqueta": "Premio al campeón en 2026", "texto": "Récord del torneo: A$111.5M en premios"},
+  {"tipo": "texto", "texto": "El cuadro principal arranca el *17* de enero"},
+  {"tipo": "texto", "texto": "La qualy se juega del *11* al 16 de enero"},
+  {"tipo": "fin", "texto": "¿Quién levanta el trofeo en *2027*?", "accion": "Síguenos para no perderte Melbourne"}
+ ]
+}
