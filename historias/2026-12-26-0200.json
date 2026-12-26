@@ -1,0 +1,55 @@
+{
+ "tema": "wta",
+ "etiqueta": "Brisbane 2027",
+ "fuente": "Tennis Australia (Brisbane International) / WTA / Crush and Rush News",
+ "musica": "tension",
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "*7* del top 10 abren 2027 en Brisbane"
+  },
+  {
+   "tipo": "dato",
+   "valor": "7",
+   "etiqueta": "Top 10 en la lista de Brisbane",
+   "texto": "Así arranca la temporada femenina"
+  },
+  {
+   "tipo": "item",
+   "rank": 9,
+   "titulo": "Iga Swiatek",
+   "valor": "Ranking WTA #9",
+   "pais": "pl"
+  },
+  {
+   "tipo": "item",
+   "rank": 3,
+   "titulo": "Aryna Sabalenka",
+   "valor": "Ranking WTA #3",
+   "pais": "by"
+  },
+  {
+   "tipo": "item",
+   "rank": 2,
+   "titulo": "Mirra Andreeva",
+   "valor": "Ranking WTA #2",
+   "pais": "ru"
+  },
+  {
+   "tipo": "item",
+   "rank": 1,
+   "titulo": "Elena Rybakina",
+   "valor": "Ranking WTA #1",
+   "pais": "kz"
+  },
+  {
+   "tipo": "texto",
+   "texto": "También están *Pegula*, *Muchova* y *Kostyuk*"
+  },
+  {
+   "tipo": "fin",
+   "texto": "¿Quién arranca mejor *2027*?",
+   "accion": "Responde con tu favorita"
+  }
+ ]
+}
