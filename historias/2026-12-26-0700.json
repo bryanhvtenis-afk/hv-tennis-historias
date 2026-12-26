@@ -1,0 +1,17 @@
+{
+ "tema": "atp",
+ "etiqueta": "Six Kings Slam 2026",
+ "fuente": "Front Office Sports / Tennis365 / NBC Sports",
+ "musica": "energia2",
+ "jugadores": [
+  {"archivo": "assets/jugadores/carlos-alcaraz.jpg", "credito": "Like tears in rain derivative work: Kaci · CC BY-SA 4.0 · Wikimedia", "nombre": "Carlos Alcaraz", "pais": "es"},
+  {"archivo": "assets/jugadores/novak-djokovic.jpg", "credito": "Andymiah · CC BY-SA 4.0 · Wikimedia", "nombre": "Novak Djokovic", "pais": "rs"}
+ ],
+ "escenas": [
+  {"tipo": "gancho", "texto": "*6 millones* por ganar una exhibición"},
+  {"tipo": "dato", "valor": "US$6M", "etiqueta": "Premio al campeón en Riad", "texto": "Six Kings Slam, del 27 al 30 de diciembre"},
+  {"tipo": "texto", "texto": "Más que el campeón de *cualquier* Grand Slam"},
+  {"tipo": "texto", "texto": "Con *Alcaraz* y *Djokovic* en el cuadro"},
+  {"tipo": "fin", "texto": "¿Quién se lleva los *6 millones*?", "accion": "Comparte con tu dobles"}
+ ]
+}
