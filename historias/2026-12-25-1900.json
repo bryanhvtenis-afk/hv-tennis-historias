@@ -3,13 +3,33 @@
  "etiqueta": "Junior Orange Bowl 2026",
  "fuente": "USTA Florida (Junior Orange Bowl, 22 dic 2026) / ZooTennis / Wikipedia (Junior Orange Bowl)",
  "musica": "energia2",
- "banderas": ["kr", "mx", "ru", "cn"],
  "escenas": [
-  {"tipo": "gancho", "texto": "*4* campeones de 12 y 14 años, *4* países"},
-  {"tipo": "dato", "valor": "4", "etiqueta": "Países en el podio del Junior Orange Bowl", "texto": "Corea, México, Rusia y China"},
-  {"tipo": "texto", "texto": "El mexicano *Alvarez Chavez* entró sin cabeza de serie"},
-  {"tipo": "texto", "texto": "Y ganó el título de 14 años en *tres sets*"},
-  {"tipo": "texto", "texto": "El coreano *Roon Lee* ganó los de 12 sin perder un set"},
-  {"tipo": "fin", "texto": "¿Tu hijo sueña con *competir* afuera?", "accion": "Escríbenos JUVENIL por DM"}
+  {
+   "tipo": "gancho",
+   "texto": "*4* campeones de 12 y 14 años, *4* países"
+  },
+  {
+   "tipo": "dato",
+   "valor": "4",
+   "etiqueta": "Países en el podio del Junior Orange Bowl",
+   "texto": "Corea, México, Rusia y China"
+  },
+  {
+   "tipo": "texto",
+   "texto": "El mexicano *Alvarez Chavez* entró sin cabeza de serie"
+  },
+  {
+   "tipo": "texto",
+   "texto": "Y ganó los de 14 años al *11.º* sembrado"
+  },
+  {
+   "tipo": "texto",
+   "texto": "El coreano *Roon Lee* ganó los de 12 sin perder un set"
+  },
+  {
+   "tipo": "fin",
+   "texto": "¿Tu hijo sueña con *competir* afuera?",
+   "accion": "Escríbenos JUVENIL por DM"
+  }
  ]
 }
