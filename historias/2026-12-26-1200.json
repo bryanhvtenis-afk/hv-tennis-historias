@@ -1,0 +1,16 @@
+{
+ "tema": "wta",
+ "etiqueta": "WTA 2026 en cifras",
+ "fuente": "WTA (comunicado oficial, 18 dic 2026) / Associated Press",
+ "musica": "energia",
+ "jugadores": [
+  {"archivo": "assets/jugadores/elena-rybakina.jpg", "credito": "Hameltion derivative work: Kacir · CC BY-SA 4.0 · Wikimedia", "nombre": "Elena Rybakina", "pais": "kz"}
+ ],
+ "escenas": [
+  {"tipo": "gancho", "texto": "*283 millones* en premios: récord del tenis femenino"},
+  {"tipo": "dato", "valor": "US$283M", "etiqueta": "Premios WTA en 2026", "texto": "14 % más que los US$249M de 2025"},
+  {"tipo": "dato", "valor": "4.6M", "etiqueta": "Espectadores en 2026", "texto": "Récord de asistencia, 12 % más"},
+  {"tipo": "texto", "texto": "*Rybakina* lideró las ganancias por primera vez: más de US$11M"},
+  {"tipo": "fin", "texto": "El tenis femenino *crece*. ¿Y tú?", "accion": "Escríbenos CLASE por DM"}
+ ]
+}
