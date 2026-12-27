@@ -1,0 +1,16 @@
+{
+ "tema": "wta",
+ "etiqueta": "WTA Finals 2026",
+ "fuente": "Reuters / Al Jazeera / Cyprus Mail (15 nov 2026)",
+ "musica": "energia",
+ "jugadores": [
+  {"archivo": "assets/jugadores/mirra-andreeva.jpg", "credito": "si.robi · CC BY-SA 2.0 · Wikimedia", "nombre": "Mirra Andreeva", "pais": "ru"}
+ ],
+ "escenas": [
+  {"tipo": "gancho", "texto": "*Andreeva* ganó el WTA Finals sin perder un set"},
+  {"tipo": "dato", "valor": "19", "etiqueta": "Años de la campeona", "texto": "Título en su debut en el torneo de maestras"},
+  {"tipo": "dato", "valor": "7-5 6-3", "etiqueta": "Final ante Svitolina", "texto": "Invicta toda la semana en Indian Wells"},
+  {"tipo": "texto", "texto": "Solo *Sharapova* ganó más joven: a los 17, en 2004"},
+  {"tipo": "fin", "texto": "¿Quién manda en *2027*?", "accion": "Responde con tu favorita"}
+ ]
+}
