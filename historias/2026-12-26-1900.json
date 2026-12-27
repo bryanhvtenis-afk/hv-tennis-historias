@@ -1,0 +1,34 @@
+{
+ "tema": "juvenil",
+ "etiqueta": "Campeona mundial junior 2026",
+ "fuente": "WTA (World Tennis honors..., 13 dic 2026) / TennisNow / World Tennis (Junior Finals Chengdu)",
+ "musica": "energia2",
+ "banderas": [
+  "cn"
+ ],
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "*Sun Xinran* cierra 2026 como la n.º 1 junior"
+  },
+  {
+   "tipo": "dato",
+   "valor": "5",
+   "etiqueta": "Títulos individuales en 2026",
+   "texto": "Campeona mundial junior, desde China"
+  },
+  {
+   "tipo": "texto",
+   "texto": "Ganó el *US Open* junior de 2026"
+  },
+  {
+   "tipo": "texto",
+   "texto": "Y arrasó con *5-0* las Finales de Chengdu"
+  },
+  {
+   "tipo": "fin",
+   "texto": "¿Tu hijo sueña con ser *número 1*?",
+   "accion": "Escríbenos JUVENIL por DM"
+  }
+ ]
+}
