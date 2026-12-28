@@ -5,7 +5,7 @@
  "musica": "energia",
  "escenas": [
   {"tipo": "gancho", "texto": "Solo *3* derrotas en todo 2026"},
-  {"tipo": "dato", "valor": "44-3", "formato": "numero", "etiqueta": "Récord de Sinner en 2026", "texto": "Seis títulos de gira"},
+  {"tipo": "dato", "valor": "44-3", "etiqueta": "Récord de Sinner en 2026", "texto": "Seis títulos de gira"},
   {"tipo": "texto", "texto": "Y cerró la temporada en *octubre* por su rodilla"},
   {"tipo": "dato", "valor": "6", "etiqueta": "Títulos ATP en 2026", "texto": "Entre ellos Wimbledon, ganado a Zverev"},
   {"tipo": "fin", "texto": "¿Qué hará *Sinner* en 2027?", "accion": "Comparte con tu dobles"}
