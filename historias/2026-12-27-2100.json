@@ -1,0 +1,16 @@
+{
+ "tema": "wta",
+ "etiqueta": "Brisbane 2027",
+ "fuente": "WTA / Sky Sports / Tennis Australia / Tennis Up To Date",
+ "musica": "energia",
+ "jugadores": [
+  {"archivo": "assets/jugadores/aryna-sabalenka.jpg", "credito": "Ocoudis derivative work: Kacir · CC0 · Wikimedia", "nombre": "Aryna Sabalenka", "pais": "by"}
+ ],
+ "escenas": [
+  {"tipo": "gancho", "texto": "*Sabalenka* busca su tercer Brisbane seguido"},
+  {"tipo": "dato", "valor": "2", "etiqueta": "Títulos seguidos en Brisbane", "texto": "Ganó en 2025 y en 2026"},
+  {"tipo": "texto", "texto": "En 2026 ganó la final 6-4 6-3 a *Kostyuk*"},
+  {"tipo": "dato", "valor": "22", "etiqueta": "Títulos WTA de su carrera", "texto": "Contados tras Brisbane 2026"},
+  {"tipo": "fin", "texto": "¿Se lleva el *tercero*?", "accion": "Responde con tu favorita"}
+ ]
+}
