@@ -1,0 +1,13 @@
+{
+ "tema": "juvenil",
+ "etiqueta": "ITF Juniors 2027",
+ "fuente": "ITF (resumen de la Junta, jun 2026; criterios de grado 2027)",
+ "musica": "tension",
+ "escenas": [
+  {"tipo": "gancho", "texto": "En 2027 los juveniles ya no se van tras *una* derrota"},
+  {"tipo": "dato", "valor": "75%", "etiqueta": "De los J30 y J60 de cada país", "texto": "Deberán usar round robin en 2027"},
+  {"tipo": "texto", "texto": "Grupos primero, *eliminación* directa después"},
+  {"tipo": "texto", "texto": "Más partidos por torneo para cada *juvenil*"},
+  {"tipo": "fin", "texto": "¿Tu hijo está listo para *jugar más*?", "accion": "Escríbenos JUVENIL por DM"}
+ ]
+}
