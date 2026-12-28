@@ -1,0 +1,13 @@
+{
+ "tema": "ao",
+ "etiqueta": "Australian Open 2027",
+ "fuente": "ATP Tour / Al Jazeera / Tennis Majors (14-15 dic 2026)",
+ "musica": "tension",
+ "escenas": [
+  {"tipo": "gancho", "texto": "El hijo de un ex n.º 1 debuta en *Melbourne*"},
+  {"tipo": "texto", "texto": "*Cruz* Hewitt recibió un wild card al cuadro principal"},
+  {"tipo": "dato", "valor": "17 ENE", "etiqueta": "Arranca el Australian Open 2027", "texto": "Su primer cuadro principal de Grand Slam"},
+  {"tipo": "texto", "texto": "Antes solo había jugado la *qualy*. Ahora llega a casa por la puerta grande"},
+  {"tipo": "fin", "texto": "¿Llegará *tan lejos* como su papá?", "accion": "Síguenos para no perdértelo"}
+ ]
+}
