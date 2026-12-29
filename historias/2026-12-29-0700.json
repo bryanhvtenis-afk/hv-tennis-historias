@@ -1,0 +1,17 @@
+{
+ "tema": "atp",
+ "etiqueta": "Six Kings Slam 2026",
+ "fuente": "Xinhua / IANS / Free Press Journal (semifinales del 28 dic 2026)",
+ "musica": "tension",
+ "jugadores": [
+  {"archivo": "assets/jugadores/novak-djokovic.jpg", "credito": "Andymiah · CC BY-SA 4.0 · Wikimedia", "nombre": "Novak Djokovic", "pais": "rs"},
+  {"archivo": "assets/jugadores/lorenzo-musetti.jpg", "credito": "si.robi · CC BY-SA 2.0 · Wikimedia", "nombre": "Lorenzo Musetti", "pais": "it"}
+ ],
+ "escenas": [
+  {"tipo": "gancho", "texto": "*Musetti* frena a Alcaraz en Riad"},
+  {"tipo": "dato", "valor": "6-4 7-5", "etiqueta": "Musetti vence a Alcaraz", "texto": "Semifinal del Six Kings Slam"},
+  {"tipo": "texto", "texto": "Del otro lado, *Djokovic* superó a Zverev por 6-3 y 6-4"},
+  {"tipo": "dato", "valor": "US$6M", "etiqueta": "Premio al campeón", "texto": "Final el miércoles 30 de diciembre"},
+  {"tipo": "fin", "texto": "¿Quién se lleva los *6 millones*?", "accion": "Responde con tu favorito"}
+ ]
+}
