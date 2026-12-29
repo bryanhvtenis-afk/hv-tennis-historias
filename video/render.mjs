@@ -30,6 +30,31 @@ const paises = new Set([...(d.banderas || []), ...[...(d.jugadores || []), ...(d
 for (const p of paises) copiar(`assets/banderas/${p}.png`, `banderas/${p}.png`);
 for (const j of d.jugadores || []) copiar(j.archivo, j.archivo);
 
+// ---------- reposteo de un reel propio ----------
+if (d.tipo === "repost") {
+  const npxR = process.platform === "win32" ? "npx.cmd" : "npx";
+  const opR = { cwd: aqui, stdio: "inherit", shell: process.platform === "win32" };
+  const r = await fetch(d.video_url);
+  if (!r.ok) throw new Error(`No se pudo descargar el reel: ${r.status}`);
+  fs.writeFileSync(path.join(pub, "reel.mp4"), Buffer.from(await r.arrayBuffer()));
+  const dur = parseFloat(execFileSync(npxR, ["remotion", "ffprobe", "-v", "error", "-show_entries", "format=duration",
+    "-of", "csv=p=0", path.join(pub, "reel.mp4")], { cwd: aqui, shell: process.platform === "win32" }).toString().trim()) || 15;
+  const propsR = path.join(aqui, "out", "props.json");
+  fs.mkdirSync(path.dirname(propsR), { recursive: true });
+  fs.writeFileSync(propsR, JSON.stringify({ ...d, duracion: Math.min(15, dur) }));
+  const crudoR = path.join(aqui, "out", "crudo.mp4");
+  const salidaR = entrada.replace(/\.json$/, ".mp4");
+  execFileSync(npxR, ["remotion", "render", "src/index.jsx", "Repost", crudoR, `--props=${propsR}`, "--codec=h264", "--crf=20", "--log=error"], opR);
+  execFileSync(npxR, ["remotion", "ffmpeg", "-y", "-loglevel", "error", "-i", crudoR, "-af", "loudnorm=I=-14:TP=-1.0:LRA=9",
+    "-ar", "48000", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", salidaR], opR);
+  for (const [nombre, t] of [["e0", 0], ["e1", Math.max(0, Math.min(15, dur) - 1)]]) {
+    execFileSync(npxR, ["remotion", "ffmpeg", "-y", "-loglevel", "error", "-ss", t.toFixed(2), "-i", salidaR, "-frames:v", "1",
+      "-q:v", "3", entrada.replace(/\.json$/, `_${nombre}.jpg`)], opR);
+  }
+  console.log(salidaR, "repost");
+  process.exit(0);
+}
+
 const props = path.join(aqui, "out", "props.json");
 fs.mkdirSync(path.dirname(props), { recursive: true });
 fs.writeFileSync(props, JSON.stringify(d));
