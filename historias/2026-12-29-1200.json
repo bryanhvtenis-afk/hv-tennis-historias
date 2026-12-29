@@ -1,0 +1,13 @@
+{
+ "tema": "ao",
+ "etiqueta": "Australian Open 2026",
+ "fuente": "ausopen.com / ESPN / AP",
+ "musica": "energia",
+ "escenas": [
+  {"tipo": "gancho", "texto": "¿Cuánto cobra *perder* en la primera ronda?"},
+  {"tipo": "dato", "valor": "A$150.000", "etiqueta": "Premio por caer en primera ronda", "texto": "Récord en el Australian Open 2026"},
+  {"tipo": "dato", "valor": "A$111,5M", "etiqueta": "Bolsa total de premios", "texto": "16 % más que los A$96,5M de 2025"},
+  {"tipo": "texto", "texto": "El campeón se llevó *A$4,15M*, un 19 % más que el año anterior"},
+  {"tipo": "fin", "texto": "¿Listo para tu primer *torneo*?", "accion": "Escríbenos CLASE por DM"}
+ ]
+}
