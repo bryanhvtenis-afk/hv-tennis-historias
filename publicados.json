@@ -1,454 +1,465 @@
 [
- {
-  "fecha": "2026-12-15",
-  "tema": "Australian Open 2027 cuenta regresiva",
-  "titulo": "Australian Open: cuenta regresiva",
-  "fuente": "ausopen.com",
-  "media_id": "18123448328519928"
- },
- {
-  "fecha": "2026-12-15",
-  "tema": "Ipek Öz campeona WTA 125 Quito",
-  "titulo": "Ipek Öz, campeona en Quito",
-  "fuente": "WTA / Canal Tenis",
-  "media_id": "18179191744458270"
- },
- {
-  "fecha": "2026-12-15",
-  "tema": "Copa Davis 2027 Ecuador vs Australia",
-  "titulo": "Ecuador visita Australia",
-  "fuente": "El Comercio / Primicias / Extra",
-  "media_id": "18136042861689113"
- },
- {
-  "fecha": "2026-12-15",
-  "tema": "WTN en torneos ITF junior J30/J60 desde 2026",
-  "titulo": "Tu WTN cuenta en los ITF junior",
-  "fuente": "ITF / FET",
-  "media_id": "18150977275602154"
- },
- {
-  "fecha": "2026-12-18",
-  "tema": "United Cup 2027 fechas 1-10 enero",
-  "titulo": "United Cup arranca el 1 de enero",
-  "fuente": "unitedcup.com / Yahoo / TSN",
-  "media_id": "17953763811067796"
- },
- {
-  "fecha": "2026-12-18",
-  "tema": "WTA 500 Brisbane arranca el 3 de enero 2027",
-  "titulo": "Brisbane inicia el WTA 500 en enero",
-  "fuente": "Tennis Majors / bet365",
-  "media_id": "18140829523708412"
- },
- {
-  "fecha": "2026-12-19",
-  "tema": "Fechas Grand Slams 2027: Roland Garros 23 may-6 jun, Wimbledon 28 jun",
-  "titulo": "Roland Garros 2027 ya tiene fecha",
-  "fuente": "Tennis Majors / Tennisnerd",
-  "media_id": "18227573908339420"
- },
- {
-  "fecha": "2026-12-19",
-  "tema": "Qualy Australian Open 2027 con ángulo Ecuador (Andrade)",
-  "titulo": "Arranca la qualy del primer Grand Slam",
-  "gancho": "¿Llegará Ecuador a Melbourne?",
-  "tema_color": "ao",
-  "cta_accion": "Escríbenos CLASE por DM",
-  "fuente": "Tennis Australia",
-  "media_id": "18135060307904419"
- },
- {
-  "fecha": "2026-12-19",
-  "tema": "Ranking ATP final 2026: Zverev #1",
-  "titulo": "Así terminó el ranking ATP 2026",
-  "gancho": "El nuevo *rey* del tenis",
-  "tema_color": "atp",
-  "cta_accion": "Responde con tu favorito",
-  "fuente": "ATP Tour",
-  "media_id": "18111429242636899"
- },
- {
-  "fecha": "2026-12-19",
-  "tema": "Premio campeón Australian Open 2026 A$4.15M",
-  "titulo": "Premio al campeón 2026",
-  "gancho": "¿Cuánto *gana* el campeón en Melbourne?",
-  "tema_color": "ao",
-  "cta_accion": "Escríbenos CLASE por DM",
-  "fuente": "Tennis Australia / ESPN",
-  "media_id": "18084846428741967"
- },
- {
-  "fecha": "2026-12-20",
-  "tema": "Ranking WTA final 2026: Rybakina #1",
-  "titulo": "Ranking WTA 2026",
-  "gancho": "*Rybakina* le quita el trono a Sabalenka",
-  "tema_color": "wta",
-  "cta_accion": "Comparte con tu dobles",
-  "fuente": "WTA / Tennis365",
-  "media_id": "17976948585195863"
- },
- {
-  "fecha": "2026-12-20",
-  "tema": "Landaluce campeón Next Gen ATP Finals 2026 (5-0)",
-  "titulo": "Next Gen ATP Finals",
-  "gancho": "De campeón *juvenil* a estrella del circuito",
-  "tema_color": "juvenil",
-  "musica": "tension",
-  "cta_accion": "Escríbenos JUVENIL por DM",
-  "fuente": "ATP Tour / Tennis TourTalk",
-  "media_id": "17901413712417464"
- },
- {
-  "fecha": "2026-12-20",
-  "tema": "One Point Slam AO 2027: Sinner y Alcaraz",
-  "titulo": "Un solo punto en Melbourne",
-  "gancho": "Sinner y Alcaraz jugarán *un solo punto*",
-  "tema_color": "ao",
-  "musica": "energia",
-  "cta_accion": "Responde con tu favorito",
-  "fuente": "ausopen.com / Punto de Break",
-  "media_id": "18135886793489104"
- },
- {
-  "fecha": "2026-12-20",
-  "tema": "Premios WTA 2026: Rybakina lidera con US$11,13M",
-  "titulo": "Premios WTA 2026",
-  "gancho": "¿Cuánto ganó la *número 1* en 2026?",
-  "tema_color": "wta",
-  "musica": "energia2",
-  "cta_accion": "Escríbenos JUVENIL por DM",
-  "fuente": "WTA / Yahoo Sports / Tennis Uptodate",
-  "media_id": "18028991996944607"
- },
- {
-  "fecha": "2026-12-20",
-  "tema": "Orange Bowl 2026: Suljic y Wakana campeones 18s",
-  "titulo": "Orange Bowl 2026",
-  "gancho": "Dos *juveniles* ganaron el Orange Bowl 2026",
-  "tema_color": "juvenil",
-  "musica": "energia",
-  "cta_accion": "Escríbenos CLASE por DM",
-  "fuente": "World Tennis Magazine / Tennis TourTalk / USTA Florida",
-  "media_id": "18123568922049896"
- },
- {
-  "fecha": "2026-12-20",
-  "tema": "Brisbane 2027: Rybakina #1, Andreeva #2 y Sabalenka #3 juntas (3-10 enero)",
-  "titulo": "Brisbane 2027: el cuadro soñado",
-  "gancho": "Las *3* mejores del mundo abren 2027 juntas",
-  "tema_color": "wta",
-  "musica": "tension",
-  "cta_accion": "Síguenos para no perdértelo",
-  "fuente": "WTA / Tennis365 / Tennis Up To Date",
-  "media_id": "18655499713004032"
- },
- {
-  "fecha": "2026-12-21",
-  "tema": "Djokovic confirma Adelaide International 2027 (11-16 enero, cabeza de serie 1)",
-  "titulo": "Djokovic ya tiene su primera parada de 2027",
-  "gancho": "*Djokovic* ya tiene su primera parada de 2027",
-  "tema_color": "atp",
-  "musica": "energia",
-  "cta_accion": "Responde con tu favorito",
-  "fuente": "Tennis Australia / Yahoo Sports / Tennis365",
-  "media_id": "17939276337142763"
- },
- {
-  "fecha": "2026-12-21",
-  "tema": "Sinner y Alcaraz empatados con 6 títulos ATP en 2026 (Zverev #1 con 2)",
-  "titulo": "Sinner y Alcaraz empatados en 2026",
-  "gancho": "*Sinner* y *Alcaraz* terminaron 2026 empatados",
-  "tema_color": "atp",
-  "musica": "tension",
-  "cta_accion": "Comparte con tu dobles",
-  "fuente": "ATP Tour (By the Numbers, 23 nov) / Tennis365",
-  "media_id": "17923341564463766"
- },
- {
-  "fecha": "2026-12-21",
-  "tema": "WTA 2026: 40 campeonas distintas en 54 torneos; Chwalińska, primera clasificada en una final de Roland Garros",
-  "titulo": "40 campeonas distintas en la WTA 2026",
-  "gancho": "*40* campeonas distintas en un solo año",
-  "tema_color": "wta",
-  "musica": "energia2",
-  "cta_accion": "Escríbenos JUVENIL por DM",
-  "fuente": "WTA (2026 stats wrap) / Roland-Garros oficial / Tennismajors",
-  "media_id": "18022264673747649"
- },
- {
-  "fecha": "2026-12-22",
-  "tema": "Wawrinka se despide en Ginebra: gana a Monfils 6-4 y el dobles con Federer 6-3, 6-2 (24 años de carrera)",
-  "titulo": "Wawrinka se despidió ganando",
-  "gancho": "*Wawrinka* se despidió ganando",
-  "tema_color": "atp",
-  "musica": "energia",
-  "cta_accion": "Responde con tu favorito",
-  "fuente": "Tennis Majors / Tennis Temple / Tennis Up To Date",
-  "media_id": "18033154772875313"
- },
- {
-  "fecha": "2026-12-22",
-  "tema": "Sinner 93.6% (44-3) y Alcaraz 90.7% (49-5): únicos sobre 90% de victorias en 2026",
-  "titulo": "Solo dos hombres pasaron el 90 %",
-  "gancho": "Solo *dos* hombres pasaron el 90 % en 2026",
-  "tema_color": "atp",
-  "musica": "tension",
-  "cta_accion": "Comparte con tu dobles",
-  "fuente": "ATP Tour (Infosys ATP Win/Loss Index, 14 dic 2026)",
-  "media_id": "18504101710110981"
- },
- {
-  "fecha": "2026-12-22",
-  "tema": "Ecuador visitará a Australia en la primera ronda de los Qualifiers de la Copa Davis 2027 (5-7 febrero); Ecuador ganó 3-1 en Quito en 2026",
-  "titulo": "Ecuador vs Australia otra vez en Copa Davis",
-  "gancho": "¿Revancha? *Ecuador* vuelve a ver a Australia",
-  "tema_color": "nacional",
-  "musica": "energia2",
-  "cta_accion": "Síguenos para no perdértelo",
-  "fuente": "Copa Davis / Tennis Australia / Tennis Tour Talk / Primicias",
-  "media_id": "18018633612004174"
- },
- {
-  "fecha": "2026-12-22",
-  "tema": "United Cup 2027: 18 equipos, Perth y Sydney, 1-10 enero; Gauff encabeza el cuadro y EE. UU. cae en el Grupo A con Croacia y Kazajistán",
-  "titulo": "El 2027 arranca con la United Cup",
-  "gancho": "El *2027* arranca con la United Cup",
-  "tema_color": "wta",
-  "musica": "energia",
-  "cta_accion": "Responde con tu favorito",
-  "fuente": "WTA (United Cup draw) / Yahoo News Australia / Yardbarker / Crush and Rush News",
-  "media_id": "18020493287977727"
- },
- {
-  "fecha": "2026-12-23",
-  "tema": "Opening Week del Australian Open 2027: Alcaraz vs Casper Ruud (12 enero) y Rybakina (n.º 1) vs Alexandra Eala; cuadro principal desde el 17 de enero",
-  "titulo": "Alcaraz ya tiene rival en Melbourne",
-  "gancho": "*Alcaraz* ya tiene rival en Melbourne",
-  "tema_color": "ao",
-  "musica": "tension",
-  "cta_accion": "Síguenos para no perdértelo",
-  "fuente": "Olympics.com / Tennis365 / Tennis Up To Date / Time Out Melbourne",
-  "media_id": "18122073413583167"
- },
- {
-  "fecha": "2026-12-23",
-  "tema": "WTA 2026 récord: $283M en premios (+14 % vs $249M), 4.6M de espectadores (+12 %); en 2027 Roma pagará premios iguales a mujeres y hombres",
-  "titulo": "El tenis femenino rompió todos los récords",
-  "gancho": "El tenis femenino rompió *todos* los récords",
-  "tema_color": "wta",
-  "musica": "energia2",
-  "cta_accion": "Escríbenos CLASE por DM",
-  "fuente": "WTA (comunicado 18 dic 2026) / Tennis Tour Talk / Surprise Sports",
-  "media_id": "17975647638198209"
- },
- {
-  "fecha": "2026-12-23",
-  "tema": "Premios WTA 2026 (14 dic): Rybakina Jugadora del Año con más del 70 % de los votos; Chwalinska (final de Roland Garros, primer título en Wuhan), Kostyuk (primer WTA 1000 en Madrid, top 10) y Zheng Qinwen (regreso tras lesión de codo)",
-  "titulo": "Las 4 historias que marcaron la WTA 2026",
-  "gancho": "Las *4* historias que marcaron la WTA 2026",
-  "tema_color": "wta",
-  "musica": "energia",
-  "cta_accion": "Comparte con tu dobles",
-  "fuente": "WTA (comunicado 14 dic 2026) / Flashscore / Tennis Up To Date / Cyprus Mail",
-  "media_id": "18100632590664859"
- },
- {
-  "fecha": "2026-12-24",
-  "tema": "Djokovic lideró el top 50 de la ATP en break points salvados 2026 (72.5 %, Alcaraz 66.4 %) y cerró 12.º, primera vez fuera del top 10 desde 2017",
-  "titulo": "Djokovic cerró 12.º y aun así manda",
-  "gancho": "*Djokovic* cerró 12.º y aun así manda",
-  "tema_color": "atp",
-  "musica": "tension",
-  "cta_accion": "Escríbenos CLASE por DM",
-  "fuente": "ATP (datos de la temporada 2026) / Yahoo Sports / Tennishead / Archysport",
-  "media_id": "18358687561265398"
- },
- {
-  "fecha": "2026-12-24",
-  "tema": "Premios ATP 2026: Zverev lidera con más de US$18M (Tennis365/Yahoo, 24 nov); Alcaraz cerca de US$12,5M pese a perder 4 meses y medio por lesión",
-  "titulo": "Zverev ganó más que Alcaraz y Sinner",
-  "gancho": "*Zverev* ganó más que Alcaraz y Sinner",
-  "tema_color": "atp",
-  "musica": "energia2",
-  "cta_accion": "Escríbenos CLASE por DM",
-  "fuente": "Tennis365 / Yahoo Sports / Tennis Up To Date",
-  "media_id": "18187704976441084"
- },
- {
-  "fecha": "2026-12-24",
-  "tema": "Lista de inscritas del Australian Open 2027: Madison Keys, campeona 2025, es la única top 20 que no aparece; 107 jugadoras en la lista inicial y 21 plazas por completar con wildcards y qualy",
-  "titulo": "Keys no aparece en la lista de Melbourne",
-  "gancho": "*Keys* no aparece en la lista de Melbourne",
-  "tema_color": "ao",
-  "musica": "energia",
-  "cta_accion": "Síguenos para no perdértelo",
-  "fuente": "WTA / Tennis365 / TennisNerd / EssentiallySports (listas publicadas el 8 dic 2026)",
-  "media_id": "18174058222413967"
- },
- {
-  "fecha": "2026-12-25",
-  "tema": "Sinner no jugará el Six Kings Slam (Riad, 27-30 dic) tras su cirugía de rodilla; Medvedev ocupa su lugar. Sinner ganó 2024 y 2025",
-  "titulo": "Sinner no estará en el Six Kings Slam",
-  "gancho": "*Sinner* no estará en el Six Kings Slam",
-  "tema_color": "atp",
-  "musica": "tension",
-  "cta_accion": "Responde con tu favorito",
-  "fuente": "Punto de Break / Tennis365 / Tennis Up To Date / Al Jazeera",
-  "media_id": "17921046357517581"
- },
- {
-  "fecha": "2026-12-25",
-  "tema": "Cuenta regresiva al Australian Open 2027: cuadro principal del 17 al 31 de enero, qualy del 11 al 16; en 2026 el campeón ganó A$4.15M y el torneo repartió un récord de A$111.5M",
-  "titulo": "Faltan 23 días para Melbourne",
-  "gancho": "Faltan *23* días para Melbourne",
-  "tema_color": "ao",
-  "musica": "energia",
-  "cta_accion": "Síguenos para no perdértelo",
-  "fuente": "Australian Open / Melbourne Park / LTA; Tennis Australia vía ATP Tour y ESPN",
-  "media_id": "18002261367106253"
- },
- {
-  "fecha": "2026-12-25",
-  "tema": "Junior Orange Bowl 2026 (12 y 14 años): cuatro campeones de cuatro países (Corea, México, Rusia, China); Alvarez Chavez ganó los 14 años sin cabeza de serie al 11.º sembrado; Roon Lee ganó los 12 sin perder un set",
-  "titulo": "4 campeones de 12 y 14 años, 4 países",
-  "gancho": "*4* campeones de 12 y 14 años, *4* países",
-  "tema_color": "juvenil",
-  "musica": "energia2",
-  "cta_accion": "Escríbenos JUVENIL por DM",
-  "fuente": "USTA Florida (22 dic 2026) / ZooTennis / Wikipedia",
-  "media_id": "18109729877443530"
- },
- {
-  "fecha": "2026-12-25",
-  "tema": "Brisbane International 2027: siete top 10 de la WTA en la lista (Rybakina n.º 1, Andreeva n.º 2, Sabalenka n.º 3, Pegula, Muchova, Swiatek, Kostyuk)",
-  "titulo": "7 del top 10 abren 2027 en Brisbane",
-  "gancho": "*7* del top 10 abren 2027 en Brisbane",
-  "tema_color": "wta",
-  "musica": "tension",
-  "cta_accion": "Responde con tu favorita",
-  "fuente": "Tennis Australia (Brisbane International) / WTA / Crush and Rush News",
-  "media_id": "18031972136930715"
- },
- {
-  "fecha": "2026-12-26",
-  "tema": "Six Kings Slam 2026 (Riad, 27-30 dic): premio de US$6M al campeón, más que cualquier Grand Slam; Alcaraz y Djokovic en el cuadro",
-  "titulo": "6 millones por ganar una exhibición",
-  "gancho": "*6 millones* por ganar una exhibición",
-  "tema_color": "atp",
-  "musica": "energia2",
-  "cta_accion": "Comparte con tu dobles",
-  "fuente": "Front Office Sports / Tennis365 / NBC Sports",
-  "media_id": "18168557419499009"
- },
- {
-  "fecha": "2026-12-26",
-  "tema": "WTA 2026 en cifras: récord de US$283M en premios (+14 % vs US$249M en 2025), 4.6M de espectadores (+12 %) y Rybakina primera vez líder de ganancias con más de US$11M",
-  "titulo": "283 millones en premios: récord del tenis femenino",
-  "gancho": "*283 millones* en premios: récord del tenis femenino",
-  "tema_color": "wta",
-  "musica": "energia",
-  "cta_accion": "Escríbenos CLASE por DM",
-  "fuente": "WTA (comunicado oficial, 18 dic 2026) / Associated Press",
-  "media_id": "18130433269917913"
- },
- {
-  "fecha": "2026-12-26",
-  "tema": "Sun Xinran, campeona mundial junior 2026: 5 títulos individuales, US Open junior y 5-0 en las Finales de Chengdu",
-  "titulo": "Sun Xinran cierra 2026 como la n.º 1 junior",
-  "gancho": "*Sun Xinran* cierra 2026 como la n.º 1 junior",
-  "tema_color": "juvenil",
-  "musica": "energia2",
-  "cta_accion": "Escríbenos JUVENIL por DM",
-  "fuente": "WTA / TennisNow",
-  "media_id": "18116930579237020"
- },
- {
-  "fecha": "2026-12-26",
-  "tema": "Andreeva (19 años) gana el WTA Finals 2026 en su debut sin perder un set: 7-5 6-3 a Svitolina en Indian Wells; segunda campeona más joven tras Sharapova (17, 2004)",
-  "titulo": "Andreeva ganó el WTA Finals sin perder un set",
-  "gancho": "*Andreeva* ganó el WTA Finals sin perder un set",
-  "tema_color": "wta",
-  "musica": "energia",
-  "cta_accion": "Responde con tu favorita",
-  "fuente": "Reuters / Al Jazeera / Cyprus Mail",
-  "media_id": "18008067255014141"
- },
- {
-  "fecha": "2026-12-27",
-  "tema": "Djokovic vuelve al Adelaide International 2027 (11-16 ene): ganó Adelaida en 2023 y luego el Australian Open; 10 títulos en Melbourne",
-  "titulo": "Djokovic vuelve a Adelaida",
-  "gancho": "*Djokovic* vuelve a Adelaida",
-  "tema_color": "ao",
-  "musica": "energia2",
-  "cta_accion": "Síguenos para no perdértelo",
-  "fuente": "ATP Tour / Flashscore / Tennis365",
-  "media_id": "17957252865050947"
- },
- {
-  "fecha": "2026-12-27",
-  "tema": "ITF Juniors 2027: al menos 75% de los J30/J60 de cada federación usarán round robin a eliminación (Junta ITF jun 2026; criterios de grado 2027)",
-  "titulo": "Juniors 2027: round robin",
-  "gancho": "En 2027 los juveniles ya no se van tras *una* derrota",
-  "tema_color": "juvenil",
-  "musica": "tension",
-  "cta_accion": "Escríbenos JUVENIL por DM",
-  "fuente": "ITF (resumen de la Junta, jun 2026; criterios de grado 2027)",
-  "media_id": "18105192047653893"
- },
- {
-  "fecha": "2026-12-27",
-  "tema": "Sabalenka (campeona de Brisbane 2025 y 2026; 22 títulos WTA) busca su tercer Brisbane seguido en 2027; final 2026: 6-4 6-3 a Kostyuk",
-  "titulo": "Sabalenka busca su tercer Brisbane seguido",
-  "gancho": "*Sabalenka* busca su tercer Brisbane seguido",
-  "tema_color": "wta",
-  "musica": "energia",
-  "cta_accion": "Responde con tu favorita",
-  "fuente": "WTA / Sky Sports / Tennis Australia / Tennis Up To Date",
-  "media_id": "18087076739364469"
- },
- {
-  "fecha": "2026-12-28",
-  "tema": "Cruz Hewitt (hijo de Lleyton Hewitt, ex n.º 1) recibe wild card al cuadro principal del Australian Open 2027, su debut en cuadro principal de Grand Slam; arranca el 17 de enero",
-  "titulo": "El hijo de un ex n.º 1 debuta en Melbourne",
-  "gancho": "El hijo de un ex n.º 1 debuta en *Melbourne*",
-  "tema_color": "ao",
-  "musica": "tension",
-  "cta_accion": "Síguenos para no perdértelo",
-  "fuente": "ATP Tour / Al Jazeera / Tennis Majors (14-15 dic 2026)",
-  "media_id": "18098825879703490"
- },
- {
-  "fecha": "2026-12-28",
-  "tema": "Sinner cerró 2026 con récord de 44-3 y 6 títulos ATP (incluido Wimbledon ante Zverev); terminó la temporada en octubre por su rodilla",
-  "titulo": "Solo 3 derrotas en todo 2026",
-  "gancho": "Solo *3* derrotas en todo 2026",
-  "tema_color": "atp",
-  "musica": "energia",
-  "cta_accion": "Comparte con tu dobles",
-  "fuente": "ATP Tour (perfil) / Yahoo Sports / Tennis Up To Date",
-  "media_id": "17984401406921134"
- },
- {
-  "fecha": "2026-12-29",
-  "tema": "Six Kings Slam 2026: Musetti vence a Alcaraz 6-4 7-5 y Djokovic a Zverev 6-3 6-4 en semifinales; final Djokovic vs Musetti el 30 dic por US$6M",
-  "titulo": "Musetti frena a Alcaraz en Riad",
-  "gancho": "*Musetti* frena a Alcaraz en Riad",
-  "tema_color": "atp",
-  "musica": "tension",
-  "cta_accion": "Responde con tu favorito",
-  "fuente": "Xinhua / IANS / Free Press Journal (semifinales del 28 dic 2026)",
-  "media_id": "18004355766025461"
- },
- {
-  "fecha": "2026-12-29",
-  "tema": "Australian Open 2026: bolsa récord de A$111,5M (+16 % vs A$96,5M), A$150.000 por caer en primera ronda y A$4,15M al campeón (+19 %)",
-  "titulo": "¿Cuánto cobra perder en primera ronda?",
-  "gancho": "¿Cuánto cobra *perder* en la primera ronda?",
-  "tema_color": "ao",
-  "musica": "energia",
-  "cta_accion": "Escríbenos CLASE por DM",
-  "fuente": "ausopen.com / ESPN / AP",
-  "media_id": "18225045724359128"
- }
+  {
+    "fecha": "2026-12-15",
+    "tema": "Australian Open 2027 cuenta regresiva",
+    "titulo": "Australian Open: cuenta regresiva",
+    "fuente": "ausopen.com",
+    "media_id": "18123448328519928"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tema": "Ipek Öz campeona WTA 125 Quito",
+    "titulo": "Ipek Öz, campeona en Quito",
+    "fuente": "WTA / Canal Tenis",
+    "media_id": "18179191744458270"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tema": "Copa Davis 2027 Ecuador vs Australia",
+    "titulo": "Ecuador visita Australia",
+    "fuente": "El Comercio / Primicias / Extra",
+    "media_id": "18136042861689113"
+  },
+  {
+    "fecha": "2026-12-15",
+    "tema": "WTN en torneos ITF junior J30/J60 desde 2026",
+    "titulo": "Tu WTN cuenta en los ITF junior",
+    "fuente": "ITF / FET",
+    "media_id": "18150977275602154"
+  },
+  {
+    "fecha": "2026-12-18",
+    "tema": "United Cup 2027 fechas 1-10 enero",
+    "titulo": "United Cup arranca el 1 de enero",
+    "fuente": "unitedcup.com / Yahoo / TSN",
+    "media_id": "17953763811067796"
+  },
+  {
+    "fecha": "2026-12-18",
+    "tema": "WTA 500 Brisbane arranca el 3 de enero 2027",
+    "titulo": "Brisbane inicia el WTA 500 en enero",
+    "fuente": "Tennis Majors / bet365",
+    "media_id": "18140829523708412"
+  },
+  {
+    "fecha": "2026-12-19",
+    "tema": "Fechas Grand Slams 2027: Roland Garros 23 may-6 jun, Wimbledon 28 jun",
+    "titulo": "Roland Garros 2027 ya tiene fecha",
+    "fuente": "Tennis Majors / Tennisnerd",
+    "media_id": "18227573908339420"
+  },
+  {
+    "fecha": "2026-12-19",
+    "tema": "Qualy Australian Open 2027 con ángulo Ecuador (Andrade)",
+    "titulo": "Arranca la qualy del primer Grand Slam",
+    "gancho": "¿Llegará Ecuador a Melbourne?",
+    "tema_color": "ao",
+    "cta_accion": "Escríbenos CLASE por DM",
+    "fuente": "Tennis Australia",
+    "media_id": "18135060307904419"
+  },
+  {
+    "fecha": "2026-12-19",
+    "tema": "Ranking ATP final 2026: Zverev #1",
+    "titulo": "Así terminó el ranking ATP 2026",
+    "gancho": "El nuevo *rey* del tenis",
+    "tema_color": "atp",
+    "cta_accion": "Responde con tu favorito",
+    "fuente": "ATP Tour",
+    "media_id": "18111429242636899"
+  },
+  {
+    "fecha": "2026-12-19",
+    "tema": "Premio campeón Australian Open 2026 A$4.15M",
+    "titulo": "Premio al campeón 2026",
+    "gancho": "¿Cuánto *gana* el campeón en Melbourne?",
+    "tema_color": "ao",
+    "cta_accion": "Escríbenos CLASE por DM",
+    "fuente": "Tennis Australia / ESPN",
+    "media_id": "18084846428741967"
+  },
+  {
+    "fecha": "2026-12-20",
+    "tema": "Ranking WTA final 2026: Rybakina #1",
+    "titulo": "Ranking WTA 2026",
+    "gancho": "*Rybakina* le quita el trono a Sabalenka",
+    "tema_color": "wta",
+    "cta_accion": "Comparte con tu dobles",
+    "fuente": "WTA / Tennis365",
+    "media_id": "17976948585195863"
+  },
+  {
+    "fecha": "2026-12-20",
+    "tema": "Landaluce campeón Next Gen ATP Finals 2026 (5-0)",
+    "titulo": "Next Gen ATP Finals",
+    "gancho": "De campeón *juvenil* a estrella del circuito",
+    "tema_color": "juvenil",
+    "musica": "tension",
+    "cta_accion": "Escríbenos JUVENIL por DM",
+    "fuente": "ATP Tour / Tennis TourTalk",
+    "media_id": "17901413712417464"
+  },
+  {
+    "fecha": "2026-12-20",
+    "tema": "One Point Slam AO 2027: Sinner y Alcaraz",
+    "titulo": "Un solo punto en Melbourne",
+    "gancho": "Sinner y Alcaraz jugarán *un solo punto*",
+    "tema_color": "ao",
+    "musica": "energia",
+    "cta_accion": "Responde con tu favorito",
+    "fuente": "ausopen.com / Punto de Break",
+    "media_id": "18135886793489104"
+  },
+  {
+    "fecha": "2026-12-20",
+    "tema": "Premios WTA 2026: Rybakina lidera con US$11,13M",
+    "titulo": "Premios WTA 2026",
+    "gancho": "¿Cuánto ganó la *número 1* en 2026?",
+    "tema_color": "wta",
+    "musica": "energia2",
+    "cta_accion": "Escríbenos JUVENIL por DM",
+    "fuente": "WTA / Yahoo Sports / Tennis Uptodate",
+    "media_id": "18028991996944607"
+  },
+  {
+    "fecha": "2026-12-20",
+    "tema": "Orange Bowl 2026: Suljic y Wakana campeones 18s",
+    "titulo": "Orange Bowl 2026",
+    "gancho": "Dos *juveniles* ganaron el Orange Bowl 2026",
+    "tema_color": "juvenil",
+    "musica": "energia",
+    "cta_accion": "Escríbenos CLASE por DM",
+    "fuente": "World Tennis Magazine / Tennis TourTalk / USTA Florida",
+    "media_id": "18123568922049896"
+  },
+  {
+    "fecha": "2026-12-20",
+    "tema": "Brisbane 2027: Rybakina #1, Andreeva #2 y Sabalenka #3 juntas (3-10 enero)",
+    "titulo": "Brisbane 2027: el cuadro soñado",
+    "gancho": "Las *3* mejores del mundo abren 2027 juntas",
+    "tema_color": "wta",
+    "musica": "tension",
+    "cta_accion": "Síguenos para no perdértelo",
+    "fuente": "WTA / Tennis365 / Tennis Up To Date",
+    "media_id": "18655499713004032"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Djokovic confirma Adelaide International 2027 (11-16 enero, cabeza de serie 1)",
+    "titulo": "Djokovic ya tiene su primera parada de 2027",
+    "gancho": "*Djokovic* ya tiene su primera parada de 2027",
+    "tema_color": "atp",
+    "musica": "energia",
+    "cta_accion": "Responde con tu favorito",
+    "fuente": "Tennis Australia / Yahoo Sports / Tennis365",
+    "media_id": "17939276337142763"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "Sinner y Alcaraz empatados con 6 títulos ATP en 2026 (Zverev #1 con 2)",
+    "titulo": "Sinner y Alcaraz empatados en 2026",
+    "gancho": "*Sinner* y *Alcaraz* terminaron 2026 empatados",
+    "tema_color": "atp",
+    "musica": "tension",
+    "cta_accion": "Comparte con tu dobles",
+    "fuente": "ATP Tour (By the Numbers, 23 nov) / Tennis365",
+    "media_id": "17923341564463766"
+  },
+  {
+    "fecha": "2026-12-21",
+    "tema": "WTA 2026: 40 campeonas distintas en 54 torneos; Chwalińska, primera clasificada en una final de Roland Garros",
+    "titulo": "40 campeonas distintas en la WTA 2026",
+    "gancho": "*40* campeonas distintas en un solo año",
+    "tema_color": "wta",
+    "musica": "energia2",
+    "cta_accion": "Escríbenos JUVENIL por DM",
+    "fuente": "WTA (2026 stats wrap) / Roland-Garros oficial / Tennismajors",
+    "media_id": "18022264673747649"
+  },
+  {
+    "fecha": "2026-12-22",
+    "tema": "Wawrinka se despide en Ginebra: gana a Monfils 6-4 y el dobles con Federer 6-3, 6-2 (24 años de carrera)",
+    "titulo": "Wawrinka se despidió ganando",
+    "gancho": "*Wawrinka* se despidió ganando",
+    "tema_color": "atp",
+    "musica": "energia",
+    "cta_accion": "Responde con tu favorito",
+    "fuente": "Tennis Majors / Tennis Temple / Tennis Up To Date",
+    "media_id": "18033154772875313"
+  },
+  {
+    "fecha": "2026-12-22",
+    "tema": "Sinner 93.6% (44-3) y Alcaraz 90.7% (49-5): únicos sobre 90% de victorias en 2026",
+    "titulo": "Solo dos hombres pasaron el 90 %",
+    "gancho": "Solo *dos* hombres pasaron el 90 % en 2026",
+    "tema_color": "atp",
+    "musica": "tension",
+    "cta_accion": "Comparte con tu dobles",
+    "fuente": "ATP Tour (Infosys ATP Win/Loss Index, 14 dic 2026)",
+    "media_id": "18504101710110981"
+  },
+  {
+    "fecha": "2026-12-22",
+    "tema": "Ecuador visitará a Australia en la primera ronda de los Qualifiers de la Copa Davis 2027 (5-7 febrero); Ecuador ganó 3-1 en Quito en 2026",
+    "titulo": "Ecuador vs Australia otra vez en Copa Davis",
+    "gancho": "¿Revancha? *Ecuador* vuelve a ver a Australia",
+    "tema_color": "nacional",
+    "musica": "energia2",
+    "cta_accion": "Síguenos para no perdértelo",
+    "fuente": "Copa Davis / Tennis Australia / Tennis Tour Talk / Primicias",
+    "media_id": "18018633612004174"
+  },
+  {
+    "fecha": "2026-12-22",
+    "tema": "United Cup 2027: 18 equipos, Perth y Sydney, 1-10 enero; Gauff encabeza el cuadro y EE. UU. cae en el Grupo A con Croacia y Kazajistán",
+    "titulo": "El 2027 arranca con la United Cup",
+    "gancho": "El *2027* arranca con la United Cup",
+    "tema_color": "wta",
+    "musica": "energia",
+    "cta_accion": "Responde con tu favorito",
+    "fuente": "WTA (United Cup draw) / Yahoo News Australia / Yardbarker / Crush and Rush News",
+    "media_id": "18020493287977727"
+  },
+  {
+    "fecha": "2026-12-23",
+    "tema": "Opening Week del Australian Open 2027: Alcaraz vs Casper Ruud (12 enero) y Rybakina (n.º 1) vs Alexandra Eala; cuadro principal desde el 17 de enero",
+    "titulo": "Alcaraz ya tiene rival en Melbourne",
+    "gancho": "*Alcaraz* ya tiene rival en Melbourne",
+    "tema_color": "ao",
+    "musica": "tension",
+    "cta_accion": "Síguenos para no perdértelo",
+    "fuente": "Olympics.com / Tennis365 / Tennis Up To Date / Time Out Melbourne",
+    "media_id": "18122073413583167"
+  },
+  {
+    "fecha": "2026-12-23",
+    "tema": "WTA 2026 récord: $283M en premios (+14 % vs $249M), 4.6M de espectadores (+12 %); en 2027 Roma pagará premios iguales a mujeres y hombres",
+    "titulo": "El tenis femenino rompió todos los récords",
+    "gancho": "El tenis femenino rompió *todos* los récords",
+    "tema_color": "wta",
+    "musica": "energia2",
+    "cta_accion": "Escríbenos CLASE por DM",
+    "fuente": "WTA (comunicado 18 dic 2026) / Tennis Tour Talk / Surprise Sports",
+    "media_id": "17975647638198209"
+  },
+  {
+    "fecha": "2026-12-23",
+    "tema": "Premios WTA 2026 (14 dic): Rybakina Jugadora del Año con más del 70 % de los votos; Chwalinska (final de Roland Garros, primer título en Wuhan), Kostyuk (primer WTA 1000 en Madrid, top 10) y Zheng Qinwen (regreso tras lesión de codo)",
+    "titulo": "Las 4 historias que marcaron la WTA 2026",
+    "gancho": "Las *4* historias que marcaron la WTA 2026",
+    "tema_color": "wta",
+    "musica": "energia",
+    "cta_accion": "Comparte con tu dobles",
+    "fuente": "WTA (comunicado 14 dic 2026) / Flashscore / Tennis Up To Date / Cyprus Mail",
+    "media_id": "18100632590664859"
+  },
+  {
+    "fecha": "2026-12-24",
+    "tema": "Djokovic lideró el top 50 de la ATP en break points salvados 2026 (72.5 %, Alcaraz 66.4 %) y cerró 12.º, primera vez fuera del top 10 desde 2017",
+    "titulo": "Djokovic cerró 12.º y aun así manda",
+    "gancho": "*Djokovic* cerró 12.º y aun así manda",
+    "tema_color": "atp",
+    "musica": "tension",
+    "cta_accion": "Escríbenos CLASE por DM",
+    "fuente": "ATP (datos de la temporada 2026) / Yahoo Sports / Tennishead / Archysport",
+    "media_id": "18358687561265398"
+  },
+  {
+    "fecha": "2026-12-24",
+    "tema": "Premios ATP 2026: Zverev lidera con más de US$18M (Tennis365/Yahoo, 24 nov); Alcaraz cerca de US$12,5M pese a perder 4 meses y medio por lesión",
+    "titulo": "Zverev ganó más que Alcaraz y Sinner",
+    "gancho": "*Zverev* ganó más que Alcaraz y Sinner",
+    "tema_color": "atp",
+    "musica": "energia2",
+    "cta_accion": "Escríbenos CLASE por DM",
+    "fuente": "Tennis365 / Yahoo Sports / Tennis Up To Date",
+    "media_id": "18187704976441084"
+  },
+  {
+    "fecha": "2026-12-24",
+    "tema": "Lista de inscritas del Australian Open 2027: Madison Keys, campeona 2025, es la única top 20 que no aparece; 107 jugadoras en la lista inicial y 21 plazas por completar con wildcards y qualy",
+    "titulo": "Keys no aparece en la lista de Melbourne",
+    "gancho": "*Keys* no aparece en la lista de Melbourne",
+    "tema_color": "ao",
+    "musica": "energia",
+    "cta_accion": "Síguenos para no perdértelo",
+    "fuente": "WTA / Tennis365 / TennisNerd / EssentiallySports (listas publicadas el 8 dic 2026)",
+    "media_id": "18174058222413967"
+  },
+  {
+    "fecha": "2026-12-25",
+    "tema": "Sinner no jugará el Six Kings Slam (Riad, 27-30 dic) tras su cirugía de rodilla; Medvedev ocupa su lugar. Sinner ganó 2024 y 2025",
+    "titulo": "Sinner no estará en el Six Kings Slam",
+    "gancho": "*Sinner* no estará en el Six Kings Slam",
+    "tema_color": "atp",
+    "musica": "tension",
+    "cta_accion": "Responde con tu favorito",
+    "fuente": "Punto de Break / Tennis365 / Tennis Up To Date / Al Jazeera",
+    "media_id": "17921046357517581"
+  },
+  {
+    "fecha": "2026-12-25",
+    "tema": "Cuenta regresiva al Australian Open 2027: cuadro principal del 17 al 31 de enero, qualy del 11 al 16; en 2026 el campeón ganó A$4.15M y el torneo repartió un récord de A$111.5M",
+    "titulo": "Faltan 23 días para Melbourne",
+    "gancho": "Faltan *23* días para Melbourne",
+    "tema_color": "ao",
+    "musica": "energia",
+    "cta_accion": "Síguenos para no perdértelo",
+    "fuente": "Australian Open / Melbourne Park / LTA; Tennis Australia vía ATP Tour y ESPN",
+    "media_id": "18002261367106253"
+  },
+  {
+    "fecha": "2026-12-25",
+    "tema": "Junior Orange Bowl 2026 (12 y 14 años): cuatro campeones de cuatro países (Corea, México, Rusia, China); Alvarez Chavez ganó los 14 años sin cabeza de serie al 11.º sembrado; Roon Lee ganó los 12 sin perder un set",
+    "titulo": "4 campeones de 12 y 14 años, 4 países",
+    "gancho": "*4* campeones de 12 y 14 años, *4* países",
+    "tema_color": "juvenil",
+    "musica": "energia2",
+    "cta_accion": "Escríbenos JUVENIL por DM",
+    "fuente": "USTA Florida (22 dic 2026) / ZooTennis / Wikipedia",
+    "media_id": "18109729877443530"
+  },
+  {
+    "fecha": "2026-12-25",
+    "tema": "Brisbane International 2027: siete top 10 de la WTA en la lista (Rybakina n.º 1, Andreeva n.º 2, Sabalenka n.º 3, Pegula, Muchova, Swiatek, Kostyuk)",
+    "titulo": "7 del top 10 abren 2027 en Brisbane",
+    "gancho": "*7* del top 10 abren 2027 en Brisbane",
+    "tema_color": "wta",
+    "musica": "tension",
+    "cta_accion": "Responde con tu favorita",
+    "fuente": "Tennis Australia (Brisbane International) / WTA / Crush and Rush News",
+    "media_id": "18031972136930715"
+  },
+  {
+    "fecha": "2026-12-26",
+    "tema": "Six Kings Slam 2026 (Riad, 27-30 dic): premio de US$6M al campeón, más que cualquier Grand Slam; Alcaraz y Djokovic en el cuadro",
+    "titulo": "6 millones por ganar una exhibición",
+    "gancho": "*6 millones* por ganar una exhibición",
+    "tema_color": "atp",
+    "musica": "energia2",
+    "cta_accion": "Comparte con tu dobles",
+    "fuente": "Front Office Sports / Tennis365 / NBC Sports",
+    "media_id": "18168557419499009"
+  },
+  {
+    "fecha": "2026-12-26",
+    "tema": "WTA 2026 en cifras: récord de US$283M en premios (+14 % vs US$249M en 2025), 4.6M de espectadores (+12 %) y Rybakina primera vez líder de ganancias con más de US$11M",
+    "titulo": "283 millones en premios: récord del tenis femenino",
+    "gancho": "*283 millones* en premios: récord del tenis femenino",
+    "tema_color": "wta",
+    "musica": "energia",
+    "cta_accion": "Escríbenos CLASE por DM",
+    "fuente": "WTA (comunicado oficial, 18 dic 2026) / Associated Press",
+    "media_id": "18130433269917913"
+  },
+  {
+    "fecha": "2026-12-26",
+    "tema": "Sun Xinran, campeona mundial junior 2026: 5 títulos individuales, US Open junior y 5-0 en las Finales de Chengdu",
+    "titulo": "Sun Xinran cierra 2026 como la n.º 1 junior",
+    "gancho": "*Sun Xinran* cierra 2026 como la n.º 1 junior",
+    "tema_color": "juvenil",
+    "musica": "energia2",
+    "cta_accion": "Escríbenos JUVENIL por DM",
+    "fuente": "WTA / TennisNow",
+    "media_id": "18116930579237020"
+  },
+  {
+    "fecha": "2026-12-26",
+    "tema": "Andreeva (19 años) gana el WTA Finals 2026 en su debut sin perder un set: 7-5 6-3 a Svitolina en Indian Wells; segunda campeona más joven tras Sharapova (17, 2004)",
+    "titulo": "Andreeva ganó el WTA Finals sin perder un set",
+    "gancho": "*Andreeva* ganó el WTA Finals sin perder un set",
+    "tema_color": "wta",
+    "musica": "energia",
+    "cta_accion": "Responde con tu favorita",
+    "fuente": "Reuters / Al Jazeera / Cyprus Mail",
+    "media_id": "18008067255014141"
+  },
+  {
+    "fecha": "2026-12-27",
+    "tema": "Djokovic vuelve al Adelaide International 2027 (11-16 ene): ganó Adelaida en 2023 y luego el Australian Open; 10 títulos en Melbourne",
+    "titulo": "Djokovic vuelve a Adelaida",
+    "gancho": "*Djokovic* vuelve a Adelaida",
+    "tema_color": "ao",
+    "musica": "energia2",
+    "cta_accion": "Síguenos para no perdértelo",
+    "fuente": "ATP Tour / Flashscore / Tennis365",
+    "media_id": "17957252865050947"
+  },
+  {
+    "fecha": "2026-12-27",
+    "tema": "ITF Juniors 2027: al menos 75% de los J30/J60 de cada federación usarán round robin a eliminación (Junta ITF jun 2026; criterios de grado 2027)",
+    "titulo": "Juniors 2027: round robin",
+    "gancho": "En 2027 los juveniles ya no se van tras *una* derrota",
+    "tema_color": "juvenil",
+    "musica": "tension",
+    "cta_accion": "Escríbenos JUVENIL por DM",
+    "fuente": "ITF (resumen de la Junta, jun 2026; criterios de grado 2027)",
+    "media_id": "18105192047653893"
+  },
+  {
+    "fecha": "2026-12-27",
+    "tema": "Sabalenka (campeona de Brisbane 2025 y 2026; 22 títulos WTA) busca su tercer Brisbane seguido en 2027; final 2026: 6-4 6-3 a Kostyuk",
+    "titulo": "Sabalenka busca su tercer Brisbane seguido",
+    "gancho": "*Sabalenka* busca su tercer Brisbane seguido",
+    "tema_color": "wta",
+    "musica": "energia",
+    "cta_accion": "Responde con tu favorita",
+    "fuente": "WTA / Sky Sports / Tennis Australia / Tennis Up To Date",
+    "media_id": "18087076739364469"
+  },
+  {
+    "fecha": "2026-12-28",
+    "tema": "Cruz Hewitt (hijo de Lleyton Hewitt, ex n.º 1) recibe wild card al cuadro principal del Australian Open 2027, su debut en cuadro principal de Grand Slam; arranca el 17 de enero",
+    "titulo": "El hijo de un ex n.º 1 debuta en Melbourne",
+    "gancho": "El hijo de un ex n.º 1 debuta en *Melbourne*",
+    "tema_color": "ao",
+    "musica": "tension",
+    "cta_accion": "Síguenos para no perdértelo",
+    "fuente": "ATP Tour / Al Jazeera / Tennis Majors (14-15 dic 2026)",
+    "media_id": "18098825879703490"
+  },
+  {
+    "fecha": "2026-12-28",
+    "tema": "Sinner cerró 2026 con récord de 44-3 y 6 títulos ATP (incluido Wimbledon ante Zverev); terminó la temporada en octubre por su rodilla",
+    "titulo": "Solo 3 derrotas en todo 2026",
+    "gancho": "Solo *3* derrotas en todo 2026",
+    "tema_color": "atp",
+    "musica": "energia",
+    "cta_accion": "Comparte con tu dobles",
+    "fuente": "ATP Tour (perfil) / Yahoo Sports / Tennis Up To Date",
+    "media_id": "17984401406921134"
+  },
+  {
+    "fecha": "2026-12-29",
+    "tema": "Six Kings Slam 2026: Musetti vence a Alcaraz 6-4 7-5 y Djokovic a Zverev 6-3 6-4 en semifinales; final Djokovic vs Musetti el 30 dic por US$6M",
+    "titulo": "Musetti frena a Alcaraz en Riad",
+    "gancho": "*Musetti* frena a Alcaraz en Riad",
+    "tema_color": "atp",
+    "musica": "tension",
+    "cta_accion": "Responde con tu favorito",
+    "fuente": "Xinhua / IANS / Free Press Journal (semifinales del 28 dic 2026)",
+    "media_id": "18004355766025461"
+  },
+  {
+    "fecha": "2026-12-29",
+    "tema": "Australian Open 2026: bolsa récord de A$111,5M (+16 % vs A$96,5M), A$150.000 por caer en primera ronda y A$4,15M al campeón (+19 %)",
+    "titulo": "¿Cuánto cobra perder en primera ronda?",
+    "gancho": "¿Cuánto cobra *perder* en la primera ronda?",
+    "tema_color": "ao",
+    "musica": "energia",
+    "cta_accion": "Escríbenos CLASE por DM",
+    "fuente": "ausopen.com / ESPN / AP",
+    "media_id": "18225045724359128"
+  },
+  {
+    "fecha": "2026-12-30",
+    "tema": "United Cup 2027: del 1 al 10 de enero en Perth y Sydney; Gauff y Noskova encabezan el cuadro femenino; final el 10 de enero en Sydney",
+    "titulo": "El tenis del 2027 arranca en 2 días",
+    "gancho": "El tenis del *2027* arranca en 2 días",
+    "tema_color": "nacional",
+    "musica": "energia2",
+    "cta_accion": "Síguenos para no perdértelo",
+    "fuente": "WTA / unitedcup.com / Gobierno de Australia Occidental",
+    "media_id": "18125328245085047"
+  }
 ]
