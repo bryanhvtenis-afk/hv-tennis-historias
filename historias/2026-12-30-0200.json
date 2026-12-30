@@ -3,12 +3,29 @@
   "etiqueta": "United Cup 2027",
   "fuente": "WTA / unitedcup.com / Gobierno de Australia Occidental",
   "musica": "energia2",
-  "banderas": ["us", "cz", "pl"],
   "escenas": [
-    {"tipo": "gancho", "texto": "El tenis del *2027* arranca en 2 días"},
-    {"tipo": "dato", "valor": "10 días", "etiqueta": "United Cup 2027", "texto": "Del 1 al 10 de enero, en Perth y Sydney"},
-    {"tipo": "texto", "texto": "Coco *Gauff* y Linda Noskova lideran el cuadro femenino"},
-    {"tipo": "texto", "texto": "La final se juega el *10* de enero en Sydney"},
-    {"tipo": "fin", "texto": "¿Quién levanta la *copa*?", "accion": "Síguenos para no perdértelo"}
+    {
+      "tipo": "gancho",
+      "texto": "El tenis del *2027* arranca en 2 días"
+    },
+    {
+      "tipo": "dato",
+      "valor": "10 días",
+      "etiqueta": "United Cup 2027",
+      "texto": "Del 1 al 10 de enero, en Perth y Sydney"
+    },
+    {
+      "tipo": "texto",
+      "texto": "Coco *Gauff* y Linda Noskova lideran el cuadro femenino"
+    },
+    {
+      "tipo": "texto",
+      "texto": "La final se juega el *10* de enero en Sydney"
+    },
+    {
+      "tipo": "fin",
+      "texto": "¿Quién levanta la *copa*?",
+      "accion": "Síguenos para no perdértelo"
+    }
   ]
 }
