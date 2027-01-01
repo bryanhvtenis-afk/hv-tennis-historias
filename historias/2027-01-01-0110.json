@@ -1,0 +1,17 @@
+{
+  "tema": "atp",
+  "etiqueta": "Six Kings Slam 2026",
+  "fuente": "Netflix Tudum / TennisNow / VAVEL (final del 30 dic 2026)",
+  "musica": "energia",
+  "jugadores": [
+    {"archivo": "assets/jugadores/lorenzo-musetti.jpg", "credito": "si.robi · CC BY-SA 2.0 · Wikimedia", "nombre": "Lorenzo Musetti", "pais": "it"},
+    {"archivo": "assets/jugadores/novak-djokovic.jpg", "credito": "Andymiah · CC BY-SA 4.0 · Wikimedia", "nombre": "Novak Djokovic", "pais": "rs"}
+  ],
+  "escenas": [
+    {"tipo": "gancho", "texto": "*Musetti* tumba a Djokovic y cobra US$6M"},
+    {"tipo": "dato", "valor": "US$6M", "etiqueta": "Premio al campeón en Riad", "texto": "El cheque más grande de su carrera"},
+    {"tipo": "texto", "texto": "Ganaba 6-2 y Djokovic igualó con *4* juegos seguidos"},
+    {"tipo": "texto", "texto": "Aun así, Musetti ganó el tie-break del *tercer* set"},
+    {"tipo": "fin", "texto": "¿Quién gana en *2027*?", "accion": "Comparte con tu dobles"}
+  ]
+}
