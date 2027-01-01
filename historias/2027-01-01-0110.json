@@ -9,7 +9,7 @@
   ],
   "escenas": [
     {"tipo": "gancho", "texto": "*Musetti* tumba a Djokovic y cobra US$6M"},
-    {"tipo": "dato", "valor": "US$6M", "etiqueta": "Premio al campeón en Riad", "texto": "El cheque más grande de su carrera"},
+    {"tipo": "dato", "valor": "US$6M", "etiqueta": "Premio al campeón en Riad", "texto": "Tras vencer a Alcaraz y a Djokovic"},
     {"tipo": "texto", "texto": "Ganaba 6-2 y Djokovic igualó con *4* juegos seguidos"},
     {"tipo": "texto", "texto": "Aun así, Musetti ganó el tie-break del *tercer* set"},
     {"tipo": "fin", "texto": "¿Quién gana en *2027*?", "accion": "Comparte con tu dobles"}
