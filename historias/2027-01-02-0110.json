@@ -1,0 +1,17 @@
+{
+  "tema": "ao",
+  "etiqueta": "Australian Open 2027",
+  "fuente": "Melbourne Park / WTA / NBC Sports / Al Jazeera (final AO 2026)",
+  "musica": "tension",
+  "jugadores": [
+    {"archivo": "assets/jugadores/elena-rybakina.jpg", "credito": "Hameltion derivative work: Kacir · CC BY-SA 4.0 · Wikimedia", "nombre": "Elena Rybakina", "pais": "kz"},
+    {"archivo": "assets/jugadores/aryna-sabalenka.jpg", "credito": "Ocoudis derivative work: Kacir · CC0 · Wikimedia", "nombre": "Aryna Sabalenka", "pais": "by"}
+  ],
+  "escenas": [
+    {"tipo": "gancho", "texto": "*Rybakina* defiende su corona el 17 de enero"},
+    {"tipo": "dato", "valor": "2", "etiqueta": "Grand Slams de Rybakina", "texto": "Remontó un 3-0 en el tercer set ante Sabalenka"},
+    {"tipo": "texto", "texto": "Final del AO 2026: *6-4, 4-6, 6-4* contra la número 1"},
+    {"tipo": "texto", "texto": "Del 11 al 31 de enero, *Melbourne* vuelve a abrir"},
+    {"tipo": "fin", "texto": "¿Repite *Rybakina* o vuelve Sabalenka?", "accion": "Responde con tu favorito"}
+  ]
+}
